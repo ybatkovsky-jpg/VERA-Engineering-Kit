@@ -20,3 +20,6 @@ Implementation 10da6a02815c30002b8192c64ffb02cc80aec465: orchestrator/scheduler.
 
 ## VEK-05 — ACCEPTED (mock scope)
 Owner-reported Windows 11 Pro / Python 3.12.10 evidence on exact 35edff58927a12c38afbdf61c2e5bfacfeb70963. `python scripts/verify.py`: PASS, 11 locked tools, errors [], exit 0. `python -m unittest discover -s tests -v`: 15/15 OK in 4.578s, exit 0; five repeats 15/15 each, 4.464–5.260s, exit 0. `git diff --check`: exit 0. `git status --short`: generated pycache only. Not independently rerun. Cooperative watchdog limitation remains. Next VEK-06 mock E2E and fail-closed Codex adapter stub; real execution prohibited.
+
+## VEK-06 — candidate HOLD
+Published adapters/codex.py c53046d85eed2543a98faa089f52e025bbc03741; docs/ISOLATION.md 6bea0f6a0ea5a1a954473504d7972df2d067a302; scheduler integration bc797c6efdb2f5be2d7f00f2e78340d2917735fb; tests/test_acceptance.py fb797cad598bbb7b35238594af18788e4f8927ab. Five new E2E tests, expected total 20. Runtime NOT RUN. Commands: `python scripts/verify.py`; `python -m unittest discover -s tests -v`; `git diff --check`; `git status --short`. Mock adapter denies all non-mock modes, no subprocess/network implementation. OS isolation and independent supervisor not implemented or verified; no real Codex authorization. Next: exact candidate runtime acceptance, then mock pilot planning. No merge.
