@@ -11,3 +11,6 @@ Remote readback of STATE.md, AUDIT.md, upstream-lock.json and scripts/verify.py 
 
 ## VEK-04B — HOLD pending runtime
 Owner-reported Windows Python 3.12.10 run on 93c27cb701074b9857192df9d09c6fe9069ef620: `python -m unittest discover -s tests -v` -> Ran 6 tests, FAILED (errors=1), WinError 32 during temporary database cleanup in test_recovery_and_fencing. Fix: explicit closing around SQLite transaction in expire helper. Test-only candidate db2bd87a0ab10aa817feb6408a81cb3991d78c51 adds spawn multiprocess contention, terminated worker with real lease expiry, stale VERIFYING fencing. Nine tests expected; NOT RUN by reviewer. Run exact candidate on Windows and report full output and exit code. VEK-05 remains HOLD. No product code changes in remediation.
+
+## VEK-04B — ACCEPTED (mock scope)
+Owner-reported runtime evidence, exact SHA 139a99ed27dcfd1c8ff8658af3594b550eabf13e, Windows 11 Pro NT 10.0.26100.0, Python 3.12.10. `python scripts/verify.py`: PASS, 11 locked tools, errors [], exit 0. `python -m unittest discover -s tests -v`: 9/9 OK in 4.637s, exit 0. Ten additional full runs: 9/9 each, 4.258–4.937s, all exit 0. `git diff --check`: exit 0; `git status --short`: only generated pycache reported. Evidence supplied by owner, not independently rerun. VEK-04B accepted for mock execution only; real external effects remain gated. Next VEK-05.
