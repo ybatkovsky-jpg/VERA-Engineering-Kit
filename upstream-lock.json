@@ -1,0 +1,390 @@
+{
+  "audited_on": "2026-12-26",
+  "status": "READ_ONLY_STATIC_REVIEW_NOT_APPROVED_FOR_INSTALL",
+  "tools": [
+    {
+      "repository": "affaan-m/ECC",
+      "commit": "88e768f5966094ce7ee163d205ce61c0a566ae31",
+      "url": "https://github.com/affaan-m/ECC/commit/88e768f5966094ce7ee163d205ce61c0a566ae31",
+      "license": "MIT",
+      "decision": "P0-PILOT",
+      "reviewed_files": [
+        {
+          "path": "LICENSE",
+          "blob_sha": "b832b6f642312312367c07688dc7426db40a82ed",
+          "url": "https://github.com/affaan-m/ECC/blob/88e768f5966094ce7ee163d205ce61c0a566ae31/LICENSE"
+        },
+        {
+          "path": "README.md",
+          "blob_sha": "246acdd0307801e6c03a5d7201b7b63839675a43",
+          "url": "https://github.com/affaan-m/ECC/blob/88e768f5966094ce7ee163d205ce61c0a566ae31/README.md"
+        },
+        {
+          "path": ".codex-plugin/plugin.json",
+          "blob_sha": "c24f7453c8a455105a839842a2408688e3b2b559",
+          "url": "https://github.com/affaan-m/ECC/blob/88e768f5966094ce7ee163d205ce61c0a566ae31/.codex-plugin/plugin.json"
+        },
+        {
+          "path": "SECURITY.md",
+          "blob_sha": "38c6702f238fbb6b86e991e0d984f6d649a7fd82",
+          "url": "https://github.com/affaan-m/ECC/blob/88e768f5966094ce7ee163d205ce61c0a566ae31/SECURITY.md"
+        },
+        {
+          "path": "package.json",
+          "blob_sha": "88daacce9e5cdc425f0f1d3d31b3db73125fda04",
+          "url": "https://github.com/affaan-m/ECC/blob/88e768f5966094ce7ee163d205ce61c0a566ae31/package.json"
+        },
+        {
+          "path": ".mcp.json",
+          "blob_sha": "77b6530182b9ccbd6281e73cf9323bf8916dbffd",
+          "url": "https://github.com/affaan-m/ECC/blob/88e768f5966094ce7ee163d205ce61c0a566ae31/.mcp.json"
+        },
+        {
+          "path": "hooks/codex-hooks.json",
+          "blob_sha": "1b7cbbdb9dca60f308f0dbc82f8fbe957dd628c5",
+          "url": "https://github.com/affaan-m/ECC/blob/88e768f5966094ce7ee163d205ce61c0a566ae31/hooks/codex-hooks.json"
+        },
+        {
+          "path": "skills/tdd-workflow/SKILL.md",
+          "blob_sha": "1ae6c43cd718b57fca7827058b34ffb768238772",
+          "url": "https://github.com/affaan-m/ECC/blob/88e768f5966094ce7ee163d205ce61c0a566ae31/skills/tdd-workflow/SKILL.md"
+        }
+      ]
+    },
+    {
+      "repository": "mattpocock/skills",
+      "commit": "688f28b1fffc493a91d0d92f4a41ec1a8a853194",
+      "url": "https://github.com/mattpocock/skills/commit/688f28b1fffc493a91d0d92f4a41ec1a8a853194",
+      "license": "MIT",
+      "decision": "P0-PILOT",
+      "reviewed_files": [
+        {
+          "path": "LICENSE",
+          "blob_sha": "f1dd2c09108dde1a5f56097cee8461b3ea834499",
+          "url": "https://github.com/mattpocock/skills/blob/688f28b1fffc493a91d0d92f4a41ec1a8a853194/LICENSE"
+        },
+        {
+          "path": "README.md",
+          "blob_sha": "ec29f5a0ef61c31fd2314f48378877b97708087a",
+          "url": "https://github.com/mattpocock/skills/blob/688f28b1fffc493a91d0d92f4a41ec1a8a853194/README.md"
+        },
+        {
+          "path": "package.json",
+          "blob_sha": "56dcdcd0923218e01a0331f3bc9b630b21683cb0",
+          "url": "https://github.com/mattpocock/skills/blob/688f28b1fffc493a91d0d92f4a41ec1a8a853194/package.json"
+        },
+        {
+          "path": "skills/engineering/domain-modeling/SKILL.md",
+          "blob_sha": "bf06c98006c3f43b739b7ae0a16f7a427e789392",
+          "url": "https://github.com/mattpocock/skills/blob/688f28b1fffc493a91d0d92f4a41ec1a8a853194/skills/engineering/domain-modeling/SKILL.md"
+        },
+        {
+          "path": "skills/engineering/grill-with-docs/SKILL.md",
+          "blob_sha": "62b9efb6f991d1b229adee7506962f13ced0c499",
+          "url": "https://github.com/mattpocock/skills/blob/688f28b1fffc493a91d0d92f4a41ec1a8a853194/skills/engineering/grill-with-docs/SKILL.md"
+        },
+        {
+          "path": "skills/engineering/tdd/SKILL.md",
+          "blob_sha": "2b63efb42ec0ed6884b33a2e4e0bf9eb3383a1dd",
+          "url": "https://github.com/mattpocock/skills/blob/688f28b1fffc493a91d0d92f4a41ec1a8a853194/skills/engineering/tdd/SKILL.md"
+        }
+      ]
+    },
+    {
+      "repository": "nextlevelbuilder/ui-ux-pro-max-skill",
+      "commit": "91feba57786a35c2b397ce060ed9075f0179b447",
+      "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/commit/91feba57786a35c2b397ce060ed9075f0179b447",
+      "license": "MIT",
+      "decision": "P1-PILOT",
+      "reviewed_files": [
+        {
+          "path": "LICENSE",
+          "blob_sha": "1e71cbf26660f31903807d099fe902c098fc7e4c",
+          "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/blob/91feba57786a35c2b397ce060ed9075f0179b447/LICENSE"
+        },
+        {
+          "path": "README.md",
+          "blob_sha": "715778ef973a23cb6fb006b03b41839e06fb15e4",
+          "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/blob/91feba57786a35c2b397ce060ed9075f0179b447/README.md"
+        },
+        {
+          "path": ".agents/plugins/marketplace.json",
+          "blob_sha": "d13ae7391f62dc6166f5db1a2ffae49e13e3c8c5",
+          "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/blob/91feba57786a35c2b397ce060ed9075f0179b447/.agents/plugins/marketplace.json"
+        }
+      ]
+    },
+    {
+      "repository": "shader-effects-inc/shaders",
+      "commit": "3e0da7f289d046e60aaabd8061a2139a7ce291dc",
+      "url": "https://github.com/shader-effects-inc/shaders/commit/3e0da7f289d046e60aaabd8061a2139a7ce291dc",
+      "license": "MIT",
+      "decision": "P2-OPTIONAL",
+      "reviewed_files": [
+        {
+          "path": "LICENSE",
+          "blob_sha": "6a1baa70be694b4d2001aabef3bea967c135f1ff",
+          "url": "https://github.com/shader-effects-inc/shaders/blob/3e0da7f289d046e60aaabd8061a2139a7ce291dc/LICENSE"
+        },
+        {
+          "path": "README.md",
+          "blob_sha": "9bceb248121443b0e90abb493c3c9d17a0c4415a",
+          "url": "https://github.com/shader-effects-inc/shaders/blob/3e0da7f289d046e60aaabd8061a2139a7ce291dc/README.md"
+        },
+        {
+          "path": "SECURITY.md",
+          "blob_sha": "bb94715260f089c01dd1b4de3c48d8a8981766c1",
+          "url": "https://github.com/shader-effects-inc/shaders/blob/3e0da7f289d046e60aaabd8061a2139a7ce291dc/SECURITY.md"
+        },
+        {
+          "path": "package.json",
+          "blob_sha": "a29761fe08f94239dede380e9ff5caaf7fd39407",
+          "url": "https://github.com/shader-effects-inc/shaders/blob/3e0da7f289d046e60aaabd8061a2139a7ce291dc/package.json"
+        },
+        {
+          "path": "skills/shaders/SKILL.md",
+          "blob_sha": "6d14ad3b13dbe05614970ad0fad68f0c8e97b4c7",
+          "url": "https://github.com/shader-effects-inc/shaders/blob/3e0da7f289d046e60aaabd8061a2139a7ce291dc/skills/shaders/SKILL.md"
+        }
+      ]
+    },
+    {
+      "repository": "heygen-com/hyperframes",
+      "commit": "c8791f968586ba9b9d59ace11a87ddd22a784d2c",
+      "url": "https://github.com/heygen-com/hyperframes/commit/c8791f968586ba9b9d59ace11a87ddd22a784d2c",
+      "license": "Apache-2.0",
+      "decision": "P1-ISOLATED",
+      "reviewed_files": [
+        {
+          "path": "LICENSE",
+          "blob_sha": "ae06b37e1c5116ccfaa615ac25ec1aabf5658d8c",
+          "url": "https://github.com/heygen-com/hyperframes/blob/c8791f968586ba9b9d59ace11a87ddd22a784d2c/LICENSE"
+        },
+        {
+          "path": "README.md",
+          "blob_sha": "889aa140f10517f68cf6272d1731cf5d1d1605ca",
+          "url": "https://github.com/heygen-com/hyperframes/blob/c8791f968586ba9b9d59ace11a87ddd22a784d2c/README.md"
+        },
+        {
+          "path": "SECURITY.md",
+          "blob_sha": "6b9b8fba72f29dbbe9ae5ba0a486f8374da75184",
+          "url": "https://github.com/heygen-com/hyperframes/blob/c8791f968586ba9b9d59ace11a87ddd22a784d2c/SECURITY.md"
+        },
+        {
+          "path": "package.json",
+          "blob_sha": "4e2e9fd286cee5106a0d97bf80970ed5dcd7c2aa",
+          "url": "https://github.com/heygen-com/hyperframes/blob/c8791f968586ba9b9d59ace11a87ddd22a784d2c/package.json"
+        },
+        {
+          "path": "server.json",
+          "blob_sha": "36e5cae80e6243d0001a562788f0cae2d7159ec9",
+          "url": "https://github.com/heygen-com/hyperframes/blob/c8791f968586ba9b9d59ace11a87ddd22a784d2c/server.json"
+        },
+        {
+          "path": "skills/hyperframes/SKILL.md",
+          "blob_sha": "bcc66d0529b5247e78399c28d427bf8af8f52895",
+          "url": "https://github.com/heygen-com/hyperframes/blob/c8791f968586ba9b9d59ace11a87ddd22a784d2c/skills/hyperframes/SKILL.md"
+        }
+      ]
+    },
+    {
+      "repository": "debpalash/VoiceStudio",
+      "commit": "ec2f85e04c0e0f1714425e344a4531f59ff0f5d8",
+      "url": "https://github.com/debpalash/VoiceStudio/commit/ec2f85e04c0e0f1714425e344a4531f59ff0f5d8",
+      "license": "AGPL-3.0-only",
+      "decision": "HOLD",
+      "reviewed_files": [
+        {
+          "path": "LICENSE",
+          "blob_sha": "be3f7b28e564e7dd05eaf59d64adba1a4065ac0e",
+          "url": "https://github.com/debpalash/VoiceStudio/blob/ec2f85e04c0e0f1714425e344a4531f59ff0f5d8/LICENSE"
+        },
+        {
+          "path": "README.md",
+          "blob_sha": "b456849d59008879de3e740812c527c1c41dcbe0",
+          "url": "https://github.com/debpalash/VoiceStudio/blob/ec2f85e04c0e0f1714425e344a4531f59ff0f5d8/README.md"
+        },
+        {
+          "path": "LICENSE-NOTICE.md",
+          "blob_sha": "799bd09e7a7c3405cbac1a642ec9b12eb3dcb248",
+          "url": "https://github.com/debpalash/VoiceStudio/blob/ec2f85e04c0e0f1714425e344a4531f59ff0f5d8/LICENSE-NOTICE.md"
+        },
+        {
+          "path": "pyproject.toml",
+          "blob_sha": "7e6a9031e2d58b8989e03dc65376d77955cdd8a4",
+          "url": "https://github.com/debpalash/VoiceStudio/blob/ec2f85e04c0e0f1714425e344a4531f59ff0f5d8/pyproject.toml"
+        }
+      ]
+    },
+    {
+      "repository": "coreyhaines31/marketingskills",
+      "commit": "52e78c716af775e50b80f72025413872aa0b09b5",
+      "url": "https://github.com/coreyhaines31/marketingskills/commit/52e78c716af775e50b80f72025413872aa0b09b5",
+      "license": "MIT",
+      "decision": "P0-VERA",
+      "reviewed_files": [
+        {
+          "path": "LICENSE",
+          "blob_sha": "7c48dd638a9ebed49a8ef0c0c4eea90105381cdf",
+          "url": "https://github.com/coreyhaines31/marketingskills/blob/52e78c716af775e50b80f72025413872aa0b09b5/LICENSE"
+        },
+        {
+          "path": "README.md",
+          "blob_sha": "04ec8f2a7962ece3014d21b40d7193a2741c4cdf",
+          "url": "https://github.com/coreyhaines31/marketingskills/blob/52e78c716af775e50b80f72025413872aa0b09b5/README.md"
+        },
+        {
+          "path": ".agents/plugins/marketplace.json",
+          "blob_sha": "8d8d33f9d0f8ae663a3cdad8f2cfb0f650a4b5dc",
+          "url": "https://github.com/coreyhaines31/marketingskills/blob/52e78c716af775e50b80f72025413872aa0b09b5/.agents/plugins/marketplace.json"
+        },
+        {
+          "path": "skills/copywriting/SKILL.md",
+          "blob_sha": "6a502950696c69d6d264d889c9f78bad044963f6",
+          "url": "https://github.com/coreyhaines31/marketingskills/blob/52e78c716af775e50b80f72025413872aa0b09b5/skills/copywriting/SKILL.md"
+        }
+      ]
+    },
+    {
+      "repository": "tt-a1i/archify",
+      "commit": "f12ba73ab145b6461fd81f23adfa4c603d2d16f8",
+      "url": "https://github.com/tt-a1i/archify/commit/f12ba73ab145b6461fd81f23adfa4c603d2d16f8",
+      "license": "Apache-2.0 (mixed notices)",
+      "decision": "P1-PILOT",
+      "reviewed_files": [
+        {
+          "path": "LICENSE",
+          "blob_sha": "d645695673349e3947e8e5ae42332d0ac3164cd7",
+          "url": "https://github.com/tt-a1i/archify/blob/f12ba73ab145b6461fd81f23adfa4c603d2d16f8/LICENSE"
+        },
+        {
+          "path": "README.md",
+          "blob_sha": "e0cafecd9b84d381d917ada477a6d27460d08464",
+          "url": "https://github.com/tt-a1i/archify/blob/f12ba73ab145b6461fd81f23adfa4c603d2d16f8/README.md"
+        },
+        {
+          "path": "NOTICE",
+          "blob_sha": "c9e0c0446c91b02c49e2b9c5479878ae24b0a052",
+          "url": "https://github.com/tt-a1i/archify/blob/f12ba73ab145b6461fd81f23adfa4c603d2d16f8/NOTICE"
+        },
+        {
+          "path": "THIRD_PARTY_NOTICES.md",
+          "blob_sha": "832f1853a826890bb5f9264a557885fcb6651bca",
+          "url": "https://github.com/tt-a1i/archify/blob/f12ba73ab145b6461fd81f23adfa4c603d2d16f8/THIRD_PARTY_NOTICES.md"
+        }
+      ]
+    },
+    {
+      "repository": "cathrynlavery/diagram-design",
+      "commit": "aadb0331b392a43329d6bae45f5976e22a519a24",
+      "url": "https://github.com/cathrynlavery/diagram-design/commit/aadb0331b392a43329d6bae45f5976e22a519a24",
+      "license": "MIT",
+      "decision": "P1-PILOT",
+      "reviewed_files": [
+        {
+          "path": "LICENSE",
+          "blob_sha": "5270ecfc40942fc2da652a7a2f3e687fc6851ba3",
+          "url": "https://github.com/cathrynlavery/diagram-design/blob/aadb0331b392a43329d6bae45f5976e22a519a24/LICENSE"
+        },
+        {
+          "path": "README.md",
+          "blob_sha": "ab82e05fc5f49d8754a581290862eccd4e35a611",
+          "url": "https://github.com/cathrynlavery/diagram-design/blob/aadb0331b392a43329d6bae45f5976e22a519a24/README.md"
+        },
+        {
+          "path": "PRIVACY.md",
+          "blob_sha": "1e905f85ffdb922a0684e6a7645be5890a0c5ca2",
+          "url": "https://github.com/cathrynlavery/diagram-design/blob/aadb0331b392a43329d6bae45f5976e22a519a24/PRIVACY.md"
+        },
+        {
+          "path": ".codex-plugin/plugin.json",
+          "blob_sha": "45bbfe93e2af45a7d1002b55114eb443dedded5e",
+          "url": "https://github.com/cathrynlavery/diagram-design/blob/aadb0331b392a43329d6bae45f5976e22a519a24/.codex-plugin/plugin.json"
+        },
+        {
+          "path": "skills/diagram-design/SKILL.md",
+          "blob_sha": "c31265ae09fb85a252537ef19bf1f67e1b622a8d",
+          "url": "https://github.com/cathrynlavery/diagram-design/blob/aadb0331b392a43329d6bae45f5976e22a519a24/skills/diagram-design/SKILL.md"
+        }
+      ]
+    },
+    {
+      "repository": "morluto/rea",
+      "commit": "d1d4de816f781a5cb26abbb72c16e36bbc54fb5b",
+      "url": "https://github.com/morluto/rea/commit/d1d4de816f781a5cb26abbb72c16e36bbc54fb5b",
+      "license": "MIT (third-party components separate)",
+      "decision": "HOLD",
+      "reviewed_files": [
+        {
+          "path": "LICENSE",
+          "blob_sha": "2d476d24fa5a9ae2ab35e5fd121494049eb2ee5d",
+          "url": "https://github.com/morluto/rea/blob/d1d4de816f781a5cb26abbb72c16e36bbc54fb5b/LICENSE"
+        },
+        {
+          "path": "README.md",
+          "blob_sha": "1f2c44847480b8be889fd26a04018a8802488e06",
+          "url": "https://github.com/morluto/rea/blob/d1d4de816f781a5cb26abbb72c16e36bbc54fb5b/README.md"
+        },
+        {
+          "path": "SECURITY.md",
+          "blob_sha": "579e14cb3ad782049097d49e06fe7af751035826",
+          "url": "https://github.com/morluto/rea/blob/d1d4de816f781a5cb26abbb72c16e36bbc54fb5b/SECURITY.md"
+        },
+        {
+          "path": "package.json",
+          "blob_sha": "60a8bed0bb6a167052e2989ee236df26f0c8db5a",
+          "url": "https://github.com/morluto/rea/blob/d1d4de816f781a5cb26abbb72c16e36bbc54fb5b/package.json"
+        },
+        {
+          "path": ".codex-plugin/plugin.json",
+          "blob_sha": "2eef62357ec9579d179ad7f0986cef65a42f27aa",
+          "url": "https://github.com/morluto/rea/blob/d1d4de816f781a5cb26abbb72c16e36bbc54fb5b/.codex-plugin/plugin.json"
+        },
+        {
+          "path": ".codex-plugin/mcp.json",
+          "blob_sha": "5d56ed4ac45495ae2b1f285c4d3396477d2e3486",
+          "url": "https://github.com/morluto/rea/blob/d1d4de816f781a5cb26abbb72c16e36bbc54fb5b/.codex-plugin/mcp.json"
+        }
+      ]
+    },
+    {
+      "repository": "eracle/OpenOutreach",
+      "commit": "8d77754d7997d5b739b78416732adcb9574a575a",
+      "url": "https://github.com/eracle/OpenOutreach/commit/8d77754d7997d5b739b78416732adcb9574a575a",
+      "license": "Apache-2.0",
+      "decision": "HOLD",
+      "reviewed_files": [
+        {
+          "path": "LICENCE.md",
+          "blob_sha": "d645695673349e3947e8e5ae42332d0ac3164cd7",
+          "url": "https://github.com/eracle/OpenOutreach/blob/8d77754d7997d5b739b78416732adcb9574a575a/LICENCE.md"
+        },
+        {
+          "path": "README.md",
+          "blob_sha": "c6e11a210813d03fa45c7005c8e5f6a7a0684ce9",
+          "url": "https://github.com/eracle/OpenOutreach/blob/8d77754d7997d5b739b78416732adcb9574a575a/README.md"
+        },
+        {
+          "path": "PRIVACY_NOTICE.md",
+          "blob_sha": "4fd1285a134978b883b7a3db6ea813c035a0b255",
+          "url": "https://github.com/eracle/OpenOutreach/blob/8d77754d7997d5b739b78416732adcb9574a575a/PRIVACY_NOTICE.md"
+        },
+        {
+          "path": "LEGAL_NOTICE.md",
+          "blob_sha": "934850f445642634e8bb91b33e8ef77b3a1b7ac3",
+          "url": "https://github.com/eracle/OpenOutreach/blob/8d77754d7997d5b739b78416732adcb9574a575a/LEGAL_NOTICE.md"
+        },
+        {
+          "path": "pyproject.toml",
+          "blob_sha": "8a9b0875d38f65e91d69c70bda137f24399d07cf",
+          "url": "https://github.com/eracle/OpenOutreach/blob/8d77754d7997d5b739b78416732adcb9574a575a/pyproject.toml"
+        },
+        {
+          "path": "skills/find-leads/SKILL.md",
+          "blob_sha": "c4000f1170d81d91ee52951dc735929bc1fb8cce",
+          "url": "https://github.com/eracle/OpenOutreach/blob/8d77754d7997d5b739b78416732adcb9574a575a/skills/find-leads/SKILL.md"
+        }
+      ]
+    }
+  ]
+}

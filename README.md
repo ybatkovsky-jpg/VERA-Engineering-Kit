@@ -1,15 +1,12 @@
-# VERA Engineering Kit
+# VERA Engineering Kit v0.1 — 26.12.2026
+Статус: **кандидат для изолированного пилота, не разрешение на установку**.
+Владелец: владелец проекта. Техническая приёмка: ВЕРА / назначенный супервизор.
 
-Independent engineering infrastructure for VERA and Codex.
+## Начать здесь
+1. Прочитать AUDIT.md — 10 инструментов витрины плюс отдельный OpenOutreach.
+2. Посмотреть upstream-lock.json — точные upstream commit SHA, ссылки, Git blob SHA прочитанных файлов. Это свидетельство проверки, не SBOM и не перечень одобренных файлов.
+3. Прочитать PILOT.md — подготовка среды, порядок подключения и контрольные тесты.
+4. Выбрать профиль в PROJECTS.md. Использовать шаблон AGENTS.addendum.md как предложение к существующим правилам, а не заменить ими AGENTS.md.
+5. Зафиксировать результаты в ACCEPTANCE.md. Запуск стороннего кода, PR, изменения репозиториев и новые подключения разрешает владелец отдельно.
 
-## Roadmap
-- Import audited v0.2 kit.
-- Implement isolated SQLite task queue and orchestrator with 180-second watchdog.
-- Add mock executor, recovery, tests and acceptance gates.
-- Enable real Codex only after isolation verification and explicit approval.
-
-## Safety
-No changes to other repositories, production, global configuration, or external spending without owner approval. No secrets or customer data in this public repository.
-
-## Status
-Bootstrap only. Kit import and runtime tests pending. Subsequent implementation on feature branches.
+Набор подготовлен отдельно, не включает сторонние исполняемые файлы, не меняет конфигурацию Codex и ничего не устанавливает. Все исходные GitHub-репозитории исследованы только чтением. Лицензии, README, отдельные манифесты и SKILL.md просмотрены на зафиксированных ревизиях. Полный SCA/SBOM, проверка всего дерева, CVE и динамическое испытание не выполнены. Статус безопасности: OPEN по каждому инструменту до испытания.

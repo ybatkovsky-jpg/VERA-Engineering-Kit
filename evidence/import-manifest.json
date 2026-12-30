@@ -1,0 +1,30 @@
+{
+  "source_sha256": "591174a813d631503985e8a9513f55c7b975dd4264efb3b34c8c2d5b07ae4242",
+  "files": {
+    "ACCEPTANCE.md": "ff48db2ec84b3762a1ff5fbd97f4227cf6f568ede06a4954a4beecc8caaf0170",
+    "AGENTS.addendum.md": "93be01d9ba48893196c4bf55234186604d81ee1ec383901f00449192d43dc0b6",
+    "AUDIT.md": "a4744044133979139bc1b38a0f822ebc545856634766bf7eb02b09d032b14e6b",
+    "PILOT.md": "30e7b52fe0aee263a9b02f79a1250fa3311267ff3d2ad12817ba90a8c293408a",
+    "PROJECTS.md": "e7a119a8829cfd1a17c713a342b05bead8931b3389829e1c1f73d06ad0a54442",
+    "README.md": "9ff8a45cc1f6cd5e231a98fcbed34f5b36adb6673068f576ccce01a29c298833",
+    "ROADMAP.md": "0388768b2464c67bc033b7ca03ac36798a1207c9a5769d4cf422c15ab7bfc87f",
+    "STATE.md": "53dcc2742732071699e15fe1b9236412b230882151909081566ceff484d3511a",
+    "benchmarks/PLAN.md": "82cb9c776aeeffdd7ca216e20d94f8b9332a1b618c58dac6a1c1d2580eb89888",
+    "docs/HANDOFF.md": "6e677feb581dfa2214c6e45b2339ec38a27eade14bd2727a36f941f8e40d8aa7",
+    "evidence/package-check.json": "46c0c72799ccdbd3982cc00dca5477b9918cef5cad0d67bdba287063c4cf2729",
+    "policies/BOUNDARIES.md": "83b4d278ffe2367ccc8c0d678497b4cc7363fada68a6268b9231acc58f2ef683",
+    "profiles/pro-climate-dialer.json": "313d36141a76e20d2f0f058d159b2e1e8e2310798aa2a8ea1846398e354a9647",
+    "profiles/pro-messenger-gateway.json": "bd98001d0fb68d4d723be6d96a3bada4766f518c25cd36bf5bbd489d753abfb9",
+    "profiles/unified-crm-finance.json": "f1e4c2bb526463ab51a64f1a137797a0e5013dde8511b18aee2b5b833e1e03e3",
+    "profiles/vera-ai.json": "e5bc93c586cea992e23ebc025f7531bac08131e3825e6f699075f625f15ed9df",
+    "scripts/inventory.py": "cd426e977074fd25cc18565edf985831e78e83e2afa873aa33941b298115edcd",
+    "scripts/verify.py": "b6cb724cd9a9c8d9975862aa17deee409cbded1fa4d57602870a3d8cbc61c898",
+    "upstream-lock.json": "fea2196ad966787308b409ddd620c8378cb3a5a559418739a052908ebe822142"
+  },
+  "redactions": [
+    "README.md owner name",
+    "PROJECTS.md repository owner",
+    "AUDIT.md location"
+  ],
+  "status": "local candidate only"
+}

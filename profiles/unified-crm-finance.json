@@ -1,0 +1,8 @@
+{
+  "project": "unified-crm-finance",
+  "mode": "isolated-pilot",
+  "approved_skills": [],
+  "network": "deny-by-default",
+  "production": false,
+  "push": false
+}
