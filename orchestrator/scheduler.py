@@ -1,11 +1,12 @@
 """Mock-only scheduler. No subprocess, network or external side effects."""
 import time
+from adapters.codex import CodexAdapter
 
 WATCHDOG_SECONDS = 180
 
 class MockExecutor:
     def execute(self, payload):
-        return payload == "mock:pass"
+        return CodexAdapter().execute(payload).passed
 
 class Scheduler:
     def __init__(self, queue, executor=None, interval=WATCHDOG_SECONDS):
