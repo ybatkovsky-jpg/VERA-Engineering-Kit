@@ -1,0 +1,2 @@
+# A/B/C benchmark
+A: baseline; B: reviewed Pocock; C: B + reviewed ECC. Same synthetic task, model, effort, baseline and independent oracle. Three repeats per profile minimum. Tasks: duplicate request idempotency; role-based access denial; deterministic quote calculation. Record elapsed seconds, tokens (null if unavailable), test counts, defects, manual interventions, network violations. Gate: no regression, no critical/high unresolved findings, no unauthorized activity; median time improvement >=15% OR token improvement >=10%. No benchmark has been run yet.
