@@ -26,3 +26,6 @@ Published adapters/codex.py c53046d85eed2543a98faa089f52e025bbc03741; docs/ISOLA
 
 ## VEK-06 — ACCEPTED (mock scope)
 Owner-reported runtime on exact SHA 62906ce093a915152f15610e10d2531cfd442239, Windows 11 Pro, Python 3.12.10. `python scripts/verify.py`: PASS, exit 0. `python -m unittest discover -s tests -v`: 20/20 OK (5 acceptance, 6 scheduler, 9 queue), 4.986s, exit 0. Ten repeat runs: 20/20 each, 4.605–4.905s, all exit 0. `git diff --check`: exit 0; `git status --short`: generated pycache only. Evidence supplied by owner, not independently rerun. No OS isolation or real Codex authorization established. VEK-07 planning only; execution HOLD pending owner decision. No scope expansion or merge.
+
+## VEK-07 — DRAFT / OWNER HOLD
+Plan docs/VEK-07-MOCK-PILOT.md published in bf2b074aa2ae4fe7659710d875c022acc7c32075. Proposed synthetic workload, acceptance criteria, scope boundaries and explicit owner decisions. No pilot executed; no runtime evidence for VEK-07. No code changes, mock scope expansion, real Codex, merge or deployment. Next action: wait for explicit owner decision on mock pilot plan. Real execution separately HOLD until verified isolation and explicit approval.
