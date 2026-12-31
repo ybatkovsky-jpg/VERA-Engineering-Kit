@@ -49,6 +49,6 @@ Therefore:
 
 The initial results are preserved. A full runbook rerun on the same candidate `d8da5caf28d6af2c95e3574354dc6d093685af01` with the network disabled must be recorded in a separate evidence directory and reviewed before final acceptance.
 
-## Sanitization note
+## Publication note
 
-In `unittest-*.log`, PowerShell error-record lines containing the local runner path were replaced with `<runner>`; the Python test output is unchanged. Pilot artifacts, `verify.log` and `pilot-console.log` are unmodified copies of the initial run output.
+In `unittest-*.log`, PowerShell error-record lines containing the local runner path were replaced with `<runner>`; the Python test output is unchanged. `verify.log` and `pilot-console.log` (originally PowerShell `Tee-Object` UTF-16LE) were converted to UTF-8 for publication; text content is unchanged. Pilot artifacts, `environment.txt` and the remaining files are unmodified copies of the initial run output.
