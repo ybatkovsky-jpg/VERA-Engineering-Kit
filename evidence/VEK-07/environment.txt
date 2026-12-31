@@ -1,0 +1,5 @@
+candidate=d8da5caf28d6af2c95e3574354dc6d093685af01
+OS=Microsoft Windows NT 10.0.26100.0
+OSCaption=Майкрософт Windows 11 Pro
+python=Python 3.12.10
+start=2026-12-31T10:07:04.9607572+10:00

@@ -1,0 +1,15 @@
+{
+  "candidate_sha_declared": "d8da5caf28d6af2c95e3574354dc6d093685af01",
+  "counts": {
+    "DONE": 80,
+    "FAILED": 20
+  },
+  "elapsed_s": 365.5929999999935,
+  "errors": [],
+  "phase_status": {
+    "recovery": "PASS",
+    "watchdog": "PASS",
+    "workload": "PASS"
+  },
+  "status": "PASS"
+}

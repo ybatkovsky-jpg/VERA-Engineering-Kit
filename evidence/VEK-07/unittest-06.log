@@ -1,0 +1,31 @@
+python : test_adapter_mock_contract (test_acceptance.AcceptanceTests.test_adapter_mock_contract) ... ok
+<runner>:54 знак:5
++     python -B -m unittest discover -s tests -v 2>&1 | Tee-Object -Fil ...
++     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (test_adapter_mo...ontract) ... ok:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+test_payload_is_data_not_command (test_acceptance.AcceptanceTests.test_payload_is_data_not_command) ... ok
+test_persistent_mixed_queue (test_acceptance.AcceptanceTests.test_persistent_mixed_queue) ... ok
+test_real_mode_denied (test_acceptance.AcceptanceTests.test_real_mode_denied) ... ok
+test_recovery_end_to_end (test_acceptance.AcceptanceTests.test_recovery_end_to_end) ... ok
+test_default_watchdog (test_scheduler.SchedulerTests.test_default_watchdog) ... ok
+test_drains_without_wait_between_tasks (test_scheduler.SchedulerTests.test_drains_without_wait_between_tasks) ... ok
+test_invalid_interval (test_scheduler.SchedulerTests.test_invalid_interval) ... ok
+test_no_real_executor (test_scheduler.SchedulerTests.test_no_real_executor) ... ok
+test_stop_before_claim (test_scheduler.SchedulerTests.test_stop_before_claim) ... ok
+test_watchdog_recovers_expired_task (test_scheduler.SchedulerTests.test_watchdog_recovers_expired_task) ... ok
+test_blocked (test_task_queue.QueueTests.test_blocked) ... ok
+test_concurrent_claim (test_task_queue.QueueTests.test_concurrent_claim) ... ok
+test_crash_and_real_lease_expiry (test_task_queue.QueueTests.test_crash_and_real_lease_expiry) ... ok
+test_lifecycle (test_task_queue.QueueTests.test_lifecycle) ... ok
+test_multiprocess_claim (test_task_queue.QueueTests.test_multiprocess_claim) ... ok
+test_recovery_and_fencing (test_task_queue.QueueTests.test_recovery_and_fencing) ... ok
+test_renew (test_task_queue.QueueTests.test_renew) ... ok
+test_retry_limit (test_task_queue.QueueTests.test_retry_limit) ... ok
+test_stale_verifying (test_task_queue.QueueTests.test_stale_verifying) ... ok
+
+----------------------------------------------------------------------
+Ran 20 tests in 4.656s
+
+OK

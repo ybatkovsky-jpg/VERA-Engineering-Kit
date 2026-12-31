@@ -1,0 +1,3118 @@
+{
+  "candidate_sha_declared": "d8da5caf28d6af2c95e3574354dc6d093685af01",
+  "command_template": "python -B scripts/vek07_mock_pilot.py --candidate-sha SHA --output NEW_DIRECTORY",
+  "elapsed_s": 365.5929999999935,
+  "errors": [],
+  "guard_scope": "Python socket/subprocess/os.system tripwires only; not OS containment",
+  "mode": "mock-only",
+  "os": "Windows",
+  "os_release": "11",
+  "phases": {
+    "recovery": {
+      "elapsed_s": 3.0940000000118744,
+      "events": [
+        {
+          "attempt": 2,
+          "elapsed_s": 3.062999999994645,
+          "id": "interrupt-running",
+          "kind": "claim"
+        },
+        {
+          "elapsed_s": 3.062999999994645,
+          "id": "interrupt-running",
+          "kind": "transition",
+          "ok": true,
+          "target": "VERIFYING"
+        },
+        {
+          "elapsed_s": 3.062999999994645,
+          "id": "interrupt-running",
+          "kind": "transition",
+          "ok": true,
+          "target": "DONE"
+        },
+        {
+          "attempt": 2,
+          "elapsed_s": 3.0789999999979045,
+          "id": "interrupt-verifying",
+          "kind": "claim"
+        },
+        {
+          "elapsed_s": 3.0789999999979045,
+          "id": "interrupt-verifying",
+          "kind": "transition",
+          "ok": true,
+          "target": "VERIFYING"
+        },
+        {
+          "elapsed_s": 3.0789999999979045,
+          "id": "interrupt-verifying",
+          "kind": "transition",
+          "ok": true,
+          "target": "DONE"
+        }
+      ],
+      "expiry_wait_s": 3.0309999999881256,
+      "interrupted_states": {
+        "interrupt-running": "RUNNING",
+        "interrupt-verifying": "VERIFYING"
+      },
+      "recovered_count": 2,
+      "rows": [
+        {
+          "attempts": 2,
+          "expires": null,
+          "id": "interrupt-running",
+          "max_attempts": 2,
+          "payload": "mock:pass",
+          "state": "DONE",
+          "token": null
+        },
+        {
+          "attempts": 2,
+          "expires": null,
+          "id": "interrupt-verifying",
+          "max_attempts": 2,
+          "payload": "mock:pass",
+          "state": "DONE",
+          "token": null
+        }
+      ],
+      "stale": {
+        "interrupt-running": {
+          "expired": {
+            "renew_rejected": true,
+            "transition_rejected": true
+          },
+          "new_verifying": {
+            "renew_rejected": true,
+            "still_verifying": true,
+            "transition_rejected": true
+          },
+          "reclaimed": {
+            "new_token_distinct": true,
+            "renew_rejected": true,
+            "transition_rejected": true
+          }
+        },
+        "interrupt-verifying": {
+          "expired": {
+            "renew_rejected": true,
+            "transition_rejected": true
+          },
+          "new_verifying": {
+            "renew_rejected": true,
+            "still_verifying": true,
+            "transition_rejected": true
+          },
+          "reclaimed": {
+            "new_token_distinct": true,
+            "renew_rejected": true,
+            "transition_rejected": true
+          }
+        }
+      },
+      "status": "PASS"
+    },
+    "watchdog": {
+      "clean_stop": true,
+      "configured_interval_s": 180,
+      "elapsed_s": 360.0309999999881,
+      "events": [
+        {
+          "count": 0,
+          "elapsed_s": 0.0,
+          "kind": "recover"
+        },
+        {
+          "count": 0,
+          "elapsed_s": 180.01599999997416,
+          "kind": "recover"
+        },
+        {
+          "count": 1,
+          "elapsed_s": 360.01599999997416,
+          "kind": "recover"
+        },
+        {
+          "attempt": 2,
+          "elapsed_s": 360.0309999999881,
+          "id": "watchdog-abandoned",
+          "kind": "claim"
+        },
+        {
+          "elapsed_s": 360.0309999999881,
+          "id": "watchdog-abandoned",
+          "kind": "transition",
+          "ok": true,
+          "target": "VERIFYING"
+        },
+        {
+          "elapsed_s": 360.0309999999881,
+          "id": "watchdog-abandoned",
+          "kind": "transition",
+          "ok": true,
+          "target": "DONE"
+        }
+      ],
+      "injected_elapsed_s": 180.03099999998813,
+      "observed_tick_intervals_s": [
+        180.01599999997416,
+        180.0
+      ],
+      "rows": [
+        {
+          "attempts": 2,
+          "expires": null,
+          "id": "watchdog-abandoned",
+          "max_attempts": 2,
+          "payload": "mock:pass",
+          "state": "DONE",
+          "token": null
+        }
+      ],
+      "stale": {
+        "new_token_distinct": true,
+        "renew_rejected": true,
+        "transition_rejected": true
+      },
+      "status": "PASS",
+      "waits": [
+        {
+          "elapsed_s": 180.01599999997416,
+          "interrupted": false,
+          "requested_s": 180.0,
+          "start_elapsed_s": 0.0
+        },
+        {
+          "elapsed_s": 180.0,
+          "interrupted": false,
+          "requested_s": 180.0,
+          "start_elapsed_s": 180.01599999997416
+        }
+      ]
+    },
+    "workload": {
+      "counts": {
+        "DONE": 80,
+        "FAILED": 20
+      },
+      "elapsed_s": 2.390999999974156,
+      "events": [
+        {
+          "attempt": 1,
+          "elapsed_s": 0.9529999999795109,
+          "id": "pilot-001",
+          "kind": "claim"
+        },
+        {
+          "elapsed_s": 0.9529999999795109,
+          "id": "pilot-001",
+          "kind": "transition",
+          "ok": true,
+          "target": "VERIFYING"
+        },
+        {
+          "elapsed_s": 0.9689999999827705,
+          "id": "pilot-001",
+          "kind": "transition",
+          "ok": true,
+          "target": "DONE"
+        },
+        {
+          "attempt": 1,
+          "elapsed_s": 0.9689999999827705,
+          "id": "pilot-002",
+          "kind": "claim"
+        },
+        {
+          "elapsed_s": 0.9689999999827705,
+          "id": "pilot-002",
+          "kind": "transition",
+          "ok": true,
+          "target": "VERIFYING"
+        },
+        {
+          "elapsed_s": 0.9849999999860302,
+          "id": "pilot-002",
+          "kind": "transition",
+          "ok": true,
+          "target": "DONE"
+        },
+        {
+          "attempt": 1,
+          "elapsed_s": 0.9849999999860302,
+          "id": "pilot-003",
+          "kind": "claim"
+        },
+        {
+          "elapsed_s": 0.9849999999860302,
+          "id": "pilot-003",
+          "kind": "transition",
+          "ok": true,
+          "target": "VERIFYING"
+        },
+        {
+          "elapsed_s": 1.0,
+          "id": "pilot-003",
+          "kind": "transition",
+          "ok": true,
+          "target": "DONE"
+        },
+        {
+          "attempt": 1,
+          "elapsed_s": 1.0,
+          "id": "pilot-004",
+          "kind": "claim"
+        },
+        {
+          "elapsed_s": 1.0,
+          "id": "pilot-004",
+          "kind": "transition",
+          "ok": true,
+          "target": "VERIFYING"
+        },
+        {
+          "elapsed_s": 1.0,
+          "id": "pilot-004",
+          "kind": "transition",
+          "ok": true,
+          "target": "DONE"
+        },
+        {
+          "attempt": 1,
+          "elapsed_s": 1.0159999999741558,
+          "id": "pilot-005",
+          "kind": "claim"
+        },
+        {
+          "elapsed_s": 1.0159999999741558,
+          "id": "pilot-005",
+          "kind": "transition",
+          "ok": true,
+          "target": "VERIFYING"
+        },
+        {
+          "elapsed_s": 1.0159999999741558,
+          "id": "pilot-005",
+          "kind": "transition",
+          "ok": true,
+          "target": "FAILED"
+        },
+        {
+          "attempt": 1,
+          "elapsed_s": 1.0309999999881256,
+          "id": "pilot-006",
+          "kind": "claim"
+        },
+        {
+          "elapsed_s": 1.0309999999881256,
+          "id": "pilot-006",
+          "kind": "transition",
+          "ok": true,
+          "target": "VERIFYING"
+        },
+        {
+          "elapsed_s": 1.0309999999881256,
+          "id": "pilot-006",
+          "kind": "transition",
+          "ok": true,
+          "target": "DONE"
+        },
+        {
+          "attempt": 1,
+          "elapsed_s": 1.0469999999913853,
+          "id": "pilot-007",
+          "kind": "claim"
+        },
+        {
+          "elapsed_s": 1.0469999999913853,
+          "id": "pilot-007",
+          "kind": "transition",
+          "ok": true,
+          "target": "VERIFYING"
+        },
+        {
+          "elapsed_s": 1.0469999999913853,
+          "id": "pilot-007",
+          "kind": "transition",
+          "ok": true,
+          "target": "DONE"
+        },
+        {
+          "attempt": 1,
+          "elapsed_s": 1.062999999994645,
+          "id": "pilot-008",
+          "kind": "claim"
+        },
+        {
+          "elapsed_s": 1.062999999994645,
+          "id": "pilot-008",
+          "kind": "transition",
+          "ok": true,
+          "target": "VERIFYING"
+        },
+        {
+          "elapsed_s": 1.062999999994645,
+          "id": "pilot-008",
+          "kind": "transition",
+          "ok": true,
+          "target": "DONE"
+        },
+        {
+          "attempt": 1,
+          "elapsed_s": 1.077999999979511,
+          "id": "pilot-009",
+          "kind": "claim"
+        },
+        {
+          "elapsed_s": 1.077999999979511,
+          "id": "pilot-009",
+          "kind": "transition",
+          "ok": true,
+          "target": "VERIFYING"
+        },
+        {
+          "elapsed_s": 1.077999999979511,
+          "id": "pilot-009",
+          "kind": "transition",
+          "ok": true,
+          "target": "DONE"
+        },
+        {
+          "attempt": 1,
+          "elapsed_s": 1.0939999999827705,
+          "id": "pilot-010",
+          "kind": "claim"
+        },
+        {
+          "elapsed_s": 1.0939999999827705,
+          "id": "pilot-010",
+          "kind": "transition",
+          "ok": true,
+          "target": "VERIFYING"
+        },
+        {
+          "elapsed_s": 1.0939999999827705,
+          "id": "pilot-010",
+          "kind": "transition",
+          "ok": true,
+          "target": "FAILED"
+        },
+        {
+          "attempt": 1,
+          "elapsed_s": 1.1099999999860302,
+          "id": "pilot-011",
+          "kind": "claim"
+        },
+        {
+          "elapsed_s": 1.1099999999860302,
+          "id": "pilot-011",
+          "kind": "transition",
+          "ok": true,
+          "target": "VERIFYING"
+        },
+        {
+          "elapsed_s": 1.1099999999860302,
+          "id": "pilot-011",
+          "kind": "transition",
+          "ok": true,
+          "target": "DONE"
+        },
+        {
+          "attempt": 1,
+          "elapsed_s": 1.125,
+          "id": "pilot-012",
+          "kind": "claim"
+        },
+        {
+          "elapsed_s": 1.125,
+          "id": "pilot-012",
+          "kind": "transition",
+          "ok": true,
+          "target": "VERIFYING"
+        },
+        {
+          "elapsed_s": 1.125,
+          "id": "pilot-012",
+          "kind": "transition",
+          "ok": true,
+          "target": "DONE"
+        },
+        {
+          "attempt": 1,
+          "elapsed_s": 1.125,
+          "id": "pilot-013",
+          "kind": "claim"
+        },
+        {
+          "elapsed_s": 1.1409999999741558,
+          "id": "pilot-013",
+          "kind": "transition",
+          "ok": true,
+          "target": "VERIFYING"
+        },
+        {
+          "elapsed_s": 1.1409999999741558,
+          "id": "pilot-013",
+          "kind": "transition",
+          "ok": true,
+          "target": "DONE"
+        },
+        {
+          "attempt": 1,
+          "elapsed_s": 1.1409999999741558,
+          "id": "pilot-014",
+          "kind": "claim"
+        },
+        {
+          "elapsed_s": 1.1559999999881256,
+          "id": "pilot-014",
+          "kind": "transition",
+          "ok": true,
+          "target": "VERIFYING"
+        },
+        {
+          "elapsed_s": 1.1559999999881256,
+          "id": "pilot-014",
+          "kind": "transition",
+          "ok": true,
+          "target": "DONE"
+        },
+        {
+          "attempt": 1,
+          "elapsed_s": 1.1719999999913853,
+          "id": "pilot-015",
+          "kind": "claim"
+        },
+        {
+          "elapsed_s": 1.1719999999913853,
+          "id": "pilot-015",
+          "kind": "transition",
+          "ok": true,
+          "target": "VERIFYING"
+        },
+        {
+          "elapsed_s": 1.1719999999913853,
+          "id": "pilot-015",
+          "kind": "transition",
+          "ok": true,
+          "target": "FAILED"
+        },
+        {
+          "attempt": 1,
+          "elapsed_s": 1.187999999994645,
+          "id": "pilot-016",
+          "kind": "claim"
+        },
+        {
+          "elapsed_s": 1.187999999994645,
+          "id": "pilot-016",
+          "kind": "transition",
+          "ok": true,
+          "target": "VERIFYING"
+        },
+        {
+          "elapsed_s": 1.187999999994645,
+          "id": "pilot-016",
+          "kind": "transition",
+          "ok": true,
+          "target": "DONE"
+        },
+        {
+          "attempt": 1,
+          "elapsed_s": 1.187999999994645,
+          "id": "pilot-017",
+          "kind": "claim"
+        },
+        {
+          "elapsed_s": 1.202999999979511,
+          "id": "pilot-017",
+          "kind": "transition",
+          "ok": true,
+          "target": "VERIFYING"
+        },
+        {
+          "elapsed_s": 1.202999999979511,
+          "id": "pilot-017",
+          "kind": "transition",
+          "ok": true,
+          "target": "DONE"
+        },
+        {
+          "attempt": 1,
+          "elapsed_s": 1.202999999979511,
+          "id": "pilot-018",
+          "kind": "claim"
+        },
+        {
+          "elapsed_s": 1.2189999999827705,
+          "id": "pilot-018",
+          "kind": "transition",
+          "ok": true,
+          "target": "VERIFYING"
+        },
+        {
+          "elapsed_s": 1.2189999999827705,
+          "id": "pilot-018",
+          "kind": "transition",
+          "ok": true,
+          "target": "DONE"
+        },
+        {
+          "attempt": 1,
+          "elapsed_s": 1.2189999999827705,
+          "id": "pilot-019",
+          "kind": "claim"
+        },
+        {
+          "elapsed_s": 1.2189999999827705,
+          "id": "pilot-019",
+          "kind": "transition",
+          "ok": true,
+          "target": "VERIFYING"
+        },
+        {
+          "elapsed_s": 1.2349999999860302,
+          "id": "pilot-019",
+          "kind": "transition",
+          "ok": true,
+          "target": "DONE"
+        },
+        {
+          "attempt": 1,
+          "elapsed_s": 1.2349999999860302,
+          "id": "pilot-020",
+          "kind": "claim"
+        },
+        {
+          "elapsed_s": 1.2349999999860302,
+          "id": "pilot-020",
+          "kind": "transition",
+          "ok": true,
+          "target": "VERIFYING"
+        },
+        {
+          "elapsed_s": 1.25,
+          "id": "pilot-020",
+          "kind": "transition",
+          "ok": true,
+          "target": "FAILED"
+        },
+        {
+          "attempt": 1,
+          "elapsed_s": 1.25,
+          "id": "pilot-021",
+          "kind": "claim"
+        },
+        {
+          "elapsed_s": 1.2659999999741558,
+          "id": "pilot-021",
+          "kind": "transition",
+          "ok": true,
+          "target": "VERIFYING"
+        },
+        {
+          "elapsed_s": 1.2659999999741558,
+          "id": "pilot-021",
+          "kind": "transition",
+          "ok": true,
+          "target": "DONE"
+        },
+        {
+          "attempt": 1,
+          "elapsed_s": 1.2659999999741558,
+          "id": "pilot-022",
+          "kind": "claim"
+        },
+        {
+          "elapsed_s": 1.2809999999881256,
+          "id": "pilot-022",
+          "kind": "transition",
+          "ok": true,
+          "target": "VERIFYING"
+        },
+        {
+          "elapsed_s": 1.2809999999881256,
+          "id": "pilot-022",
+          "kind": "transition",
+          "ok": true,
+          "target": "DONE"
+        },
+        {
+          "attempt": 1,
+          "elapsed_s": 1.2809999999881256,
+          "id": "pilot-023",
+          "kind": "claim"
+        },
+        {
+          "elapsed_s": 1.2809999999881256,
+          "id": "pilot-023",
+          "kind": "transition",
+          "ok": true,
+          "target": "VERIFYING"
+        },
+        {
+          "elapsed_s": 1.2969999999913853,
+          "id": "pilot-023",
+          "kind": "transition",
+          "ok": true,
+          "target": "DONE"
+        },
+        {
+          "attempt": 1,
+          "elapsed_s": 1.2969999999913853,
+          "id": "pilot-024",
+          "kind": "claim"
+        },
+        {
+          "elapsed_s": 1.2969999999913853,
+          "id": "pilot-024",
+          "kind": "transition",
+          "ok": true,
+          "target": "VERIFYING"
+        },
+        {
+          "elapsed_s": 1.312999999994645,
+          "id": "pilot-024",
+          "kind": "transition",
+          "ok": true,
+          "target": "DONE"
+        },
+        {
+          "attempt": 1,
+          "elapsed_s": 1.312999999994645,
+          "id": "pilot-025",
+          "kind": "claim"
+        },
+        {
+          "elapsed_s": 1.312999999994645,
+          "id": "pilot-025",
+          "kind": "transition",
+          "ok": true,
+          "target": "VERIFYING"
+        },
+        {
+          "elapsed_s": 1.312999999994645,
+          "id": "pilot-025",
+          "kind": "transition",
+          "ok": true,
+          "target": "FAILED"
+        },
+        {
+          "attempt": 1,
+          "elapsed_s": 1.327999999979511,
+          "id": "pilot-026",
+          "kind": "claim"
+        },
+        {
+          "elapsed_s": 1.327999999979511,
+          "id": "pilot-026",
+          "kind": "transition",
+          "ok": true,
+          "target": "VERIFYING"
+        },
+        {
+          "elapsed_s": 1.3439999999827705,
+          "id": "pilot-026",
+          "kind": "transition",
+          "ok": true,
+          "target": "DONE"
+        },
+        {
+          "attempt": 1,
+          "elapsed_s": 1.3439999999827705,
+          "id": "pilot-027",
+          "kind": "claim"
+        },
+        {
+          "elapsed_s": 1.3439999999827705,
+          "id": "pilot-027",
+          "kind": "transition",
+          "ok": true,
+          "target": "VERIFYING"
+        },
+        {
+          "elapsed_s": 1.3439999999827705,
+          "id": "pilot-027",
+          "kind": "transition",
+          "ok": true,
+          "target": "DONE"
+        },
+        {
+          "attempt": 1,
+          "elapsed_s": 1.3599999999860302,
+          "id": "pilot-028",
+          "kind": "claim"
+        },
+        {
+          "elapsed_s": 1.3599999999860302,
+          "id": "pilot-028",
+          "kind": "transition",
+          "ok": true,
+          "target": "VERIFYING"
+        },
+        {
+          "elapsed_s": 1.3599999999860302,
+          "id": "pilot-028",
+          "kind": "transition",
+          "ok": true,
+          "target": "DONE"
+        },
+        {
+          "attempt": 1,
+          "elapsed_s": 1.375,
+          "id": "pilot-029",
+          "kind": "claim"
+        },
+        {
+          "elapsed_s": 1.375,
+          "id": "pilot-029",
+          "kind": "transition",
+          "ok": true,
+          "target": "VERIFYING"
+        },
+        {
+          "elapsed_s": 1.375,
+          "id": "pilot-029",
+          "kind": "transition",
+          "ok": true,
+          "target": "DONE"
+        },
+        {
+          "attempt": 1,
+          "elapsed_s": 1.375,
+          "id": "pilot-030",
+          "kind": "claim"
+        },
+        {
+          "elapsed_s": 1.3909999999741558,
+          "id": "pilot-030",
+          "kind": "transition",
+          "ok": true,
+          "target": "VERIFYING"
+        },
+        {
+          "elapsed_s": 1.3909999999741558,
+          "id": "pilot-030",
+          "kind": "transition",
+          "ok": true,
+          "target": "FAILED"
+        },
+        {
+          "attempt": 1,
+          "elapsed_s": 1.4059999999881256,
+          "id": "pilot-031",
+          "kind": "claim"
+        },
+        {
+          "elapsed_s": 1.4059999999881256,
+          "id": "pilot-031",
+          "kind": "transition",
+          "ok": true,
+          "target": "VERIFYING"
+        },
+        {
+          "elapsed_s": 1.4059999999881256,
+          "id": "pilot-031",
+          "kind": "transition",
+          "ok": true,
+          "target": "DONE"
+        },
+        {
+          "attempt": 1,
+          "elapsed_s": 1.4059999999881256,
+          "id": "pilot-032",
+          "kind": "claim"
+        },
+        {
+          "elapsed_s": 1.4219999999913853,
+          "id": "pilot-032",
+          "kind": "transition",
+          "ok": true,
+          "target": "VERIFYING"
+        },
+        {
+          "elapsed_s": 1.4219999999913853,
+          "id": "pilot-032",
+          "kind": "transition",
+          "ok": true,
+          "target": "DONE"
+        },
+        {
+          "attempt": 1,
+          "elapsed_s": 1.4219999999913853,
+          "id": "pilot-033",
+          "kind": "claim"
+        },
+        {
+          "elapsed_s": 1.437999999994645,
+          "id": "pilot-033",
+          "kind": "transition",
+          "ok": true,
+          "target": "VERIFYING"
+        },
+        {
+          "elapsed_s": 1.437999999994645,
+          "id": "pilot-033",
+          "kind": "transition",
+          "ok": true,
+          "target": "DONE"
+        },
+        {
+          "attempt": 1,
+          "elapsed_s": 1.437999999994645,
+          "id": "pilot-034",
+          "kind": "claim"
+        },
+        {
+          "elapsed_s": 1.452999999979511,
+          "id": "pilot-034",
+          "kind": "transition",
+          "ok": true,
+          "target": "VERIFYING"
+        },
+        {
+          "elapsed_s": 1.452999999979511,
+          "id": "pilot-034",
+          "kind": "transition",
+          "ok": true,
+          "target": "DONE"
+        },
+        {
+          "attempt": 1,
+          "elapsed_s": 1.452999999979511,
+          "id": "pilot-035",
+          "kind": "claim"
+        },
+        {
+          "elapsed_s": 1.452999999979511,
+          "id": "pilot-035",
+          "kind": "transition",
+          "ok": true,
+          "target": "VERIFYING"
+        },
+        {
+          "elapsed_s": 1.4689999999827705,
+          "id": "pilot-035",
+          "kind": "transition",
+          "ok": true,
+          "target": "FAILED"
+        },
+        {
+          "attempt": 1,
+          "elapsed_s": 1.4689999999827705,
+          "id": "pilot-036",
+          "kind": "claim"
+        },
+        {
+          "elapsed_s": 1.4689999999827705,
+          "id": "pilot-036",
+          "kind": "transition",
+          "ok": true,
+          "target": "VERIFYING"
+        },
+        {
+          "elapsed_s": 1.4849999999860302,
+          "id": "pilot-036",
+          "kind": "transition",
+          "ok": true,
+          "target": "DONE"
+        },
+        {
+          "attempt": 1,
+          "elapsed_s": 1.4849999999860302,
+          "id": "pilot-037",
+          "kind": "claim"
+        },
+        {
+          "elapsed_s": 1.4849999999860302,
+          "id": "pilot-037",
+          "kind": "transition",
+          "ok": true,
+          "target": "VERIFYING"
+        },
+        {
+          "elapsed_s": 1.4849999999860302,
+          "id": "pilot-037",
+          "kind": "transition",
+          "ok": true,
+          "target": "DONE"
+        },
+        {
+          "attempt": 1,
+          "elapsed_s": 1.5,
+          "id": "pilot-038",
+          "kind": "claim"
+        },
+        {
+          "elapsed_s": 1.5,
+          "id": "pilot-038",
+          "kind": "transition",
+          "ok": true,
+          "target": "VERIFYING"
+        },
+        {
+          "elapsed_s": 1.5,
+          "id": "pilot-038",
+          "kind": "transition",
+          "ok": true,
+          "target": "DONE"
+        },
+        {
+          "attempt": 1,
+          "elapsed_s": 1.5,
+          "id": "pilot-039",
+          "kind": "claim"
+        },
+        {
+          "elapsed_s": 1.5159999999741558,
+          "id": "pilot-039",
+          "kind": "transition",
+          "ok": true,
+          "target": "VERIFYING"
+        },
+        {
+          "elapsed_s": 1.5159999999741558,
+          "id": "pilot-039",
+          "kind": "transition",
+          "ok": true,
+          "target": "DONE"
+        },
+        {
+          "attempt": 1,
+          "elapsed_s": 1.5159999999741558,
+          "id": "pilot-040",
+          "kind": "claim"
+        },
+        {
+          "elapsed_s": 1.5309999999881256,
+          "id": "pilot-040",
+          "kind": "transition",
+          "ok": true,
+          "target": "VERIFYING"
+        },
+        {
+          "elapsed_s": 1.5309999999881256,
+          "id": "pilot-040",
+          "kind": "transition",
+          "ok": true,
+          "target": "FAILED"
+        },
+        {
+          "attempt": 1,
+          "elapsed_s": 1.5309999999881256,
+          "id": "pilot-041",
+          "kind": "claim"
+        },
+        {
+          "elapsed_s": 1.5309999999881256,
+          "id": "pilot-041",
+          "kind": "transition",
+          "ok": true,
+          "target": "VERIFYING"
+        },
+        {
+          "elapsed_s": 1.5469999999913853,
+          "id": "pilot-041",
+          "kind": "transition",
+          "ok": true,
+          "target": "DONE"
+        },
+        {
+          "attempt": 1,
+          "elapsed_s": 1.5469999999913853,
+          "id": "pilot-042",
+          "kind": "claim"
+        },
+        {
+          "elapsed_s": 1.5469999999913853,
+          "id": "pilot-042",
+          "kind": "transition",
+          "ok": true,
+          "target": "VERIFYING"
+        },
+        {
+          "elapsed_s": 1.562999999994645,
+          "id": "pilot-042",
+          "kind": "transition",
+          "ok": true,
+          "target": "DONE"
+        },
+        {
+          "attempt": 1,
+          "elapsed_s": 1.562999999994645,
+          "id": "pilot-043",
+          "kind": "claim"
+        },
+        {
+          "elapsed_s": 1.562999999994645,
+          "id": "pilot-043",
+          "kind": "transition",
+          "ok": true,
+          "target": "VERIFYING"
+        },
+        {
+          "elapsed_s": 1.562999999994645,
+          "id": "pilot-043",
+          "kind": "transition",
+          "ok": true,
+          "target": "DONE"
+        },
+        {
+          "attempt": 1,
+          "elapsed_s": 1.577999999979511,
+          "id": "pilot-044",
+          "kind": "claim"
+        },
+        {
+          "elapsed_s": 1.577999999979511,
+          "id": "pilot-044",
+          "kind": "transition",
+          "ok": true,
+          "target": "VERIFYING"
+        },
+        {
+          "elapsed_s": 1.577999999979511,
+          "id": "pilot-044",
+          "kind": "transition",
+          "ok": true,
+          "target": "DONE"
+        },
+        {
+          "attempt": 1,
+          "elapsed_s": 1.5939999999827705,
+          "id": "pilot-045",
+          "kind": "claim"
+        },
+        {
+          "elapsed_s": 1.5939999999827705,
+          "id": "pilot-045",
+          "kind": "transition",
+          "ok": true,
+          "target": "VERIFYING"
+        },
+        {
+          "elapsed_s": 1.5939999999827705,
+          "id": "pilot-045",
+          "kind": "transition",
+          "ok": true,
+          "target": "FAILED"
+        },
+        {
+          "attempt": 1,
+          "elapsed_s": 1.6099999999860302,
+          "id": "pilot-046",
+          "kind": "claim"
+        },
+        {
+          "elapsed_s": 1.6099999999860302,
+          "id": "pilot-046",
+          "kind": "transition",
+          "ok": true,
+          "target": "VERIFYING"
+        },
+        {
+          "elapsed_s": 1.6099999999860302,
+          "id": "pilot-046",
+          "kind": "transition",
+          "ok": true,
+          "target": "DONE"
+        },
+        {
+          "attempt": 1,
+          "elapsed_s": 1.625,
+          "id": "pilot-047",
+          "kind": "claim"
+        },
+        {
+          "elapsed_s": 1.625,
+          "id": "pilot-047",
+          "kind": "transition",
+          "ok": true,
+          "target": "VERIFYING"
+        },
+        {
+          "elapsed_s": 1.625,
+          "id": "pilot-047",
+          "kind": "transition",
+          "ok": true,
+          "target": "DONE"
+        },
+        {
+          "attempt": 1,
+          "elapsed_s": 1.625,
+          "id": "pilot-048",
+          "kind": "claim"
+        },
+        {
+          "elapsed_s": 1.6409999999741558,
+          "id": "pilot-048",
+          "kind": "transition",
+          "ok": true,
+          "target": "VERIFYING"
+        },
+        {
+          "elapsed_s": 1.6409999999741558,
+          "id": "pilot-048",
+          "kind": "transition",
+          "ok": true,
+          "target": "DONE"
+        },
+        {
+          "attempt": 1,
+          "elapsed_s": 1.6409999999741558,
+          "id": "pilot-049",
+          "kind": "claim"
+        },
+        {
+          "elapsed_s": 1.6559999999881256,
+          "id": "pilot-049",
+          "kind": "transition",
+          "ok": true,
+          "target": "VERIFYING"
+        },
+        {
+          "elapsed_s": 1.6559999999881256,
+          "id": "pilot-049",
+          "kind": "transition",
+          "ok": true,
+          "target": "DONE"
+        },
+        {
+          "attempt": 1,
+          "elapsed_s": 1.6559999999881256,
+          "id": "pilot-050",
+          "kind": "claim"
+        },
+        {
+          "elapsed_s": 1.6719999999913853,
+          "id": "pilot-050",
+          "kind": "transition",
+          "ok": true,
+          "target": "VERIFYING"
+        },
+        {
+          "elapsed_s": 1.6719999999913853,
+          "id": "pilot-050",
+          "kind": "transition",
+          "ok": true,
+          "target": "FAILED"
+        },
+        {
+          "attempt": 1,
+          "elapsed_s": 1.6719999999913853,
+          "id": "pilot-051",
+          "kind": "claim"
+        },
+        {
+          "elapsed_s": 1.6719999999913853,
+          "id": "pilot-051",
+          "kind": "transition",
+          "ok": true,
+          "target": "VERIFYING"
+        },
+        {
+          "elapsed_s": 1.687999999994645,
+          "id": "pilot-051",
+          "kind": "transition",
+          "ok": true,
+          "target": "DONE"
+        },
+        {
+          "attempt": 1,
+          "elapsed_s": 1.687999999994645,
+          "id": "pilot-052",
+          "kind": "claim"
+        },
+        {
+          "elapsed_s": 1.687999999994645,
+          "id": "pilot-052",
+          "kind": "transition",
+          "ok": true,
+          "target": "VERIFYING"
+        },
+        {
+          "elapsed_s": 1.702999999979511,
+          "id": "pilot-052",
+          "kind": "transition",
+          "ok": true,
+          "target": "DONE"
+        },
+        {
+          "attempt": 1,
+          "elapsed_s": 1.702999999979511,
+          "id": "pilot-053",
+          "kind": "claim"
+        },
+        {
+          "elapsed_s": 1.702999999979511,
+          "id": "pilot-053",
+          "kind": "transition",
+          "ok": true,
+          "target": "VERIFYING"
+        },
+        {
+          "elapsed_s": 1.702999999979511,
+          "id": "pilot-053",
+          "kind": "transition",
+          "ok": true,
+          "target": "DONE"
+        },
+        {
+          "attempt": 1,
+          "elapsed_s": 1.7189999999827705,
+          "id": "pilot-054",
+          "kind": "claim"
+        },
+        {
+          "elapsed_s": 1.7189999999827705,
+          "id": "pilot-054",
+          "kind": "transition",
+          "ok": true,
+          "target": "VERIFYING"
+        },
+        {
+          "elapsed_s": 1.7189999999827705,
+          "id": "pilot-054",
+          "kind": "transition",
+          "ok": true,
+          "target": "DONE"
+        },
+        {
+          "attempt": 1,
+          "elapsed_s": 1.7349999999860302,
+          "id": "pilot-055",
+          "kind": "claim"
+        },
+        {
+          "elapsed_s": 1.7349999999860302,
+          "id": "pilot-055",
+          "kind": "transition",
+          "ok": true,
+          "target": "VERIFYING"
+        },
+        {
+          "elapsed_s": 1.7349999999860302,
+          "id": "pilot-055",
+          "kind": "transition",
+          "ok": true,
+          "target": "FAILED"
+        },
+        {
+          "attempt": 1,
+          "elapsed_s": 1.75,
+          "id": "pilot-056",
+          "kind": "claim"
+        },
+        {
+          "elapsed_s": 1.75,
+          "id": "pilot-056",
+          "kind": "transition",
+          "ok": true,
+          "target": "VERIFYING"
+        },
+        {
+          "elapsed_s": 1.75,
+          "id": "pilot-056",
+          "kind": "transition",
+          "ok": true,
+          "target": "DONE"
+        },
+        {
+          "attempt": 1,
+          "elapsed_s": 1.7659999999741558,
+          "id": "pilot-057",
+          "kind": "claim"
+        },
+        {
+          "elapsed_s": 1.7659999999741558,
+          "id": "pilot-057",
+          "kind": "transition",
+          "ok": true,
+          "target": "VERIFYING"
+        },
+        {
+          "elapsed_s": 1.7659999999741558,
+          "id": "pilot-057",
+          "kind": "transition",
+          "ok": true,
+          "target": "DONE"
+        },
+        {
+          "attempt": 1,
+          "elapsed_s": 1.7659999999741558,
+          "id": "pilot-058",
+          "kind": "claim"
+        },
+        {
+          "elapsed_s": 1.7809999999881256,
+          "id": "pilot-058",
+          "kind": "transition",
+          "ok": true,
+          "target": "VERIFYING"
+        },
+        {
+          "elapsed_s": 1.7809999999881256,
+          "id": "pilot-058",
+          "kind": "transition",
+          "ok": true,
+          "target": "DONE"
+        },
+        {
+          "attempt": 1,
+          "elapsed_s": 1.7969999999913853,
+          "id": "pilot-059",
+          "kind": "claim"
+        },
+        {
+          "elapsed_s": 1.7969999999913853,
+          "id": "pilot-059",
+          "kind": "transition",
+          "ok": true,
+          "target": "VERIFYING"
+        },
+        {
+          "elapsed_s": 1.7969999999913853,
+          "id": "pilot-059",
+          "kind": "transition",
+          "ok": true,
+          "target": "DONE"
+        },
+        {
+          "attempt": 1,
+          "elapsed_s": 1.812999999994645,
+          "id": "pilot-060",
+          "kind": "claim"
+        },
+        {
+          "elapsed_s": 1.812999999994645,
+          "id": "pilot-060",
+          "kind": "transition",
+          "ok": true,
+          "target": "VERIFYING"
+        },
+        {
+          "elapsed_s": 1.812999999994645,
+          "id": "pilot-060",
+          "kind": "transition",
+          "ok": true,
+          "target": "FAILED"
+        },
+        {
+          "attempt": 1,
+          "elapsed_s": 1.827999999979511,
+          "id": "pilot-061",
+          "kind": "claim"
+        },
+        {
+          "elapsed_s": 1.827999999979511,
+          "id": "pilot-061",
+          "kind": "transition",
+          "ok": true,
+          "target": "VERIFYING"
+        },
+        {
+          "elapsed_s": 1.827999999979511,
+          "id": "pilot-061",
+          "kind": "transition",
+          "ok": true,
+          "target": "DONE"
+        },
+        {
+          "attempt": 1,
+          "elapsed_s": 1.827999999979511,
+          "id": "pilot-062",
+          "kind": "claim"
+        },
+        {
+          "elapsed_s": 1.8439999999827705,
+          "id": "pilot-062",
+          "kind": "transition",
+          "ok": true,
+          "target": "VERIFYING"
+        },
+        {
+          "elapsed_s": 1.8439999999827705,
+          "id": "pilot-062",
+          "kind": "transition",
+          "ok": true,
+          "target": "DONE"
+        },
+        {
+          "attempt": 1,
+          "elapsed_s": 1.8439999999827705,
+          "id": "pilot-063",
+          "kind": "claim"
+        },
+        {
+          "elapsed_s": 1.8599999999860302,
+          "id": "pilot-063",
+          "kind": "transition",
+          "ok": true,
+          "target": "VERIFYING"
+        },
+        {
+          "elapsed_s": 1.8599999999860302,
+          "id": "pilot-063",
+          "kind": "transition",
+          "ok": true,
+          "target": "DONE"
+        },
+        {
+          "attempt": 1,
+          "elapsed_s": 1.8599999999860302,
+          "id": "pilot-064",
+          "kind": "claim"
+        },
+        {
+          "elapsed_s": 1.875,
+          "id": "pilot-064",
+          "kind": "transition",
+          "ok": true,
+          "target": "VERIFYING"
+        },
+        {
+          "elapsed_s": 1.875,
+          "id": "pilot-064",
+          "kind": "transition",
+          "ok": true,
+          "target": "DONE"
+        },
+        {
+          "attempt": 1,
+          "elapsed_s": 1.875,
+          "id": "pilot-065",
+          "kind": "claim"
+        },
+        {
+          "elapsed_s": 1.8909999999741558,
+          "id": "pilot-065",
+          "kind": "transition",
+          "ok": true,
+          "target": "VERIFYING"
+        },
+        {
+          "elapsed_s": 1.8909999999741558,
+          "id": "pilot-065",
+          "kind": "transition",
+          "ok": true,
+          "target": "FAILED"
+        },
+        {
+          "attempt": 1,
+          "elapsed_s": 1.8909999999741558,
+          "id": "pilot-066",
+          "kind": "claim"
+        },
+        {
+          "elapsed_s": 1.9059999999881256,
+          "id": "pilot-066",
+          "kind": "transition",
+          "ok": true,
+          "target": "VERIFYING"
+        },
+        {
+          "elapsed_s": 1.9059999999881256,
+          "id": "pilot-066",
+          "kind": "transition",
+          "ok": true,
+          "target": "DONE"
+        },
+        {
+          "attempt": 1,
+          "elapsed_s": 1.9059999999881256,
+          "id": "pilot-067",
+          "kind": "claim"
+        },
+        {
+          "elapsed_s": 1.9219999999913853,
+          "id": "pilot-067",
+          "kind": "transition",
+          "ok": true,
+          "target": "VERIFYING"
+        },
+        {
+          "elapsed_s": 1.9219999999913853,
+          "id": "pilot-067",
+          "kind": "transition",
+          "ok": true,
+          "target": "DONE"
+        },
+        {
+          "attempt": 1,
+          "elapsed_s": 1.9219999999913853,
+          "id": "pilot-068",
+          "kind": "claim"
+        },
+        {
+          "elapsed_s": 1.937999999994645,
+          "id": "pilot-068",
+          "kind": "transition",
+          "ok": true,
+          "target": "VERIFYING"
+        },
+        {
+          "elapsed_s": 1.937999999994645,
+          "id": "pilot-068",
+          "kind": "transition",
+          "ok": true,
+          "target": "DONE"
+        },
+        {
+          "attempt": 1,
+          "elapsed_s": 1.937999999994645,
+          "id": "pilot-069",
+          "kind": "claim"
+        },
+        {
+          "elapsed_s": 1.952999999979511,
+          "id": "pilot-069",
+          "kind": "transition",
+          "ok": true,
+          "target": "VERIFYING"
+        },
+        {
+          "elapsed_s": 1.952999999979511,
+          "id": "pilot-069",
+          "kind": "transition",
+          "ok": true,
+          "target": "DONE"
+        },
+        {
+          "attempt": 1,
+          "elapsed_s": 1.952999999979511,
+          "id": "pilot-070",
+          "kind": "claim"
+        },
+        {
+          "elapsed_s": 1.9689999999827705,
+          "id": "pilot-070",
+          "kind": "transition",
+          "ok": true,
+          "target": "VERIFYING"
+        },
+        {
+          "elapsed_s": 1.9689999999827705,
+          "id": "pilot-070",
+          "kind": "transition",
+          "ok": true,
+          "target": "FAILED"
+        },
+        {
+          "attempt": 1,
+          "elapsed_s": 1.9689999999827705,
+          "id": "pilot-071",
+          "kind": "claim"
+        },
+        {
+          "elapsed_s": 1.9849999999860302,
+          "id": "pilot-071",
+          "kind": "transition",
+          "ok": true,
+          "target": "VERIFYING"
+        },
+        {
+          "elapsed_s": 1.9849999999860302,
+          "id": "pilot-071",
+          "kind": "transition",
+          "ok": true,
+          "target": "DONE"
+        },
+        {
+          "attempt": 1,
+          "elapsed_s": 1.9849999999860302,
+          "id": "pilot-072",
+          "kind": "claim"
+        },
+        {
+          "elapsed_s": 2.0,
+          "id": "pilot-072",
+          "kind": "transition",
+          "ok": true,
+          "target": "VERIFYING"
+        },
+        {
+          "elapsed_s": 2.0,
+          "id": "pilot-072",
+          "kind": "transition",
+          "ok": true,
+          "target": "DONE"
+        },
+        {
+          "attempt": 1,
+          "elapsed_s": 2.0,
+          "id": "pilot-073",
+          "kind": "claim"
+        },
+        {
+          "elapsed_s": 2.015999999974156,
+          "id": "pilot-073",
+          "kind": "transition",
+          "ok": true,
+          "target": "VERIFYING"
+        },
+        {
+          "elapsed_s": 2.015999999974156,
+          "id": "pilot-073",
+          "kind": "transition",
+          "ok": true,
+          "target": "DONE"
+        },
+        {
+          "attempt": 1,
+          "elapsed_s": 2.015999999974156,
+          "id": "pilot-074",
+          "kind": "claim"
+        },
+        {
+          "elapsed_s": 2.0309999999881256,
+          "id": "pilot-074",
+          "kind": "transition",
+          "ok": true,
+          "target": "VERIFYING"
+        },
+        {
+          "elapsed_s": 2.0309999999881256,
+          "id": "pilot-074",
+          "kind": "transition",
+          "ok": true,
+          "target": "DONE"
+        },
+        {
+          "attempt": 1,
+          "elapsed_s": 2.0309999999881256,
+          "id": "pilot-075",
+          "kind": "claim"
+        },
+        {
+          "elapsed_s": 2.0469999999913853,
+          "id": "pilot-075",
+          "kind": "transition",
+          "ok": true,
+          "target": "VERIFYING"
+        },
+        {
+          "elapsed_s": 2.0469999999913853,
+          "id": "pilot-075",
+          "kind": "transition",
+          "ok": true,
+          "target": "FAILED"
+        },
+        {
+          "attempt": 1,
+          "elapsed_s": 2.0469999999913853,
+          "id": "pilot-076",
+          "kind": "claim"
+        },
+        {
+          "elapsed_s": 2.062999999994645,
+          "id": "pilot-076",
+          "kind": "transition",
+          "ok": true,
+          "target": "VERIFYING"
+        },
+        {
+          "elapsed_s": 2.062999999994645,
+          "id": "pilot-076",
+          "kind": "transition",
+          "ok": true,
+          "target": "DONE"
+        },
+        {
+          "attempt": 1,
+          "elapsed_s": 2.062999999994645,
+          "id": "pilot-077",
+          "kind": "claim"
+        },
+        {
+          "elapsed_s": 2.077999999979511,
+          "id": "pilot-077",
+          "kind": "transition",
+          "ok": true,
+          "target": "VERIFYING"
+        },
+        {
+          "elapsed_s": 2.077999999979511,
+          "id": "pilot-077",
+          "kind": "transition",
+          "ok": true,
+          "target": "DONE"
+        },
+        {
+          "attempt": 1,
+          "elapsed_s": 2.077999999979511,
+          "id": "pilot-078",
+          "kind": "claim"
+        },
+        {
+          "elapsed_s": 2.077999999979511,
+          "id": "pilot-078",
+          "kind": "transition",
+          "ok": true,
+          "target": "VERIFYING"
+        },
+        {
+          "elapsed_s": 2.0939999999827705,
+          "id": "pilot-078",
+          "kind": "transition",
+          "ok": true,
+          "target": "DONE"
+        },
+        {
+          "attempt": 1,
+          "elapsed_s": 2.0939999999827705,
+          "id": "pilot-079",
+          "kind": "claim"
+        },
+        {
+          "elapsed_s": 2.0939999999827705,
+          "id": "pilot-079",
+          "kind": "transition",
+          "ok": true,
+          "target": "VERIFYING"
+        },
+        {
+          "elapsed_s": 2.10999999998603,
+          "id": "pilot-079",
+          "kind": "transition",
+          "ok": true,
+          "target": "DONE"
+        },
+        {
+          "attempt": 1,
+          "elapsed_s": 2.10999999998603,
+          "id": "pilot-080",
+          "kind": "claim"
+        },
+        {
+          "elapsed_s": 2.10999999998603,
+          "id": "pilot-080",
+          "kind": "transition",
+          "ok": true,
+          "target": "VERIFYING"
+        },
+        {
+          "elapsed_s": 2.125,
+          "id": "pilot-080",
+          "kind": "transition",
+          "ok": true,
+          "target": "FAILED"
+        },
+        {
+          "attempt": 1,
+          "elapsed_s": 2.125,
+          "id": "pilot-081",
+          "kind": "claim"
+        },
+        {
+          "elapsed_s": 2.125,
+          "id": "pilot-081",
+          "kind": "transition",
+          "ok": true,
+          "target": "VERIFYING"
+        },
+        {
+          "elapsed_s": 2.125,
+          "id": "pilot-081",
+          "kind": "transition",
+          "ok": true,
+          "target": "DONE"
+        },
+        {
+          "attempt": 1,
+          "elapsed_s": 2.140999999974156,
+          "id": "pilot-082",
+          "kind": "claim"
+        },
+        {
+          "elapsed_s": 2.140999999974156,
+          "id": "pilot-082",
+          "kind": "transition",
+          "ok": true,
+          "target": "VERIFYING"
+        },
+        {
+          "elapsed_s": 2.140999999974156,
+          "id": "pilot-082",
+          "kind": "transition",
+          "ok": true,
+          "target": "DONE"
+        },
+        {
+          "attempt": 1,
+          "elapsed_s": 2.1559999999881256,
+          "id": "pilot-083",
+          "kind": "claim"
+        },
+        {
+          "elapsed_s": 2.1559999999881256,
+          "id": "pilot-083",
+          "kind": "transition",
+          "ok": true,
+          "target": "VERIFYING"
+        },
+        {
+          "elapsed_s": 2.1559999999881256,
+          "id": "pilot-083",
+          "kind": "transition",
+          "ok": true,
+          "target": "DONE"
+        },
+        {
+          "attempt": 1,
+          "elapsed_s": 2.1719999999913853,
+          "id": "pilot-084",
+          "kind": "claim"
+        },
+        {
+          "elapsed_s": 2.1719999999913853,
+          "id": "pilot-084",
+          "kind": "transition",
+          "ok": true,
+          "target": "VERIFYING"
+        },
+        {
+          "elapsed_s": 2.1719999999913853,
+          "id": "pilot-084",
+          "kind": "transition",
+          "ok": true,
+          "target": "DONE"
+        },
+        {
+          "attempt": 1,
+          "elapsed_s": 2.1719999999913853,
+          "id": "pilot-085",
+          "kind": "claim"
+        },
+        {
+          "elapsed_s": 2.187999999994645,
+          "id": "pilot-085",
+          "kind": "transition",
+          "ok": true,
+          "target": "VERIFYING"
+        },
+        {
+          "elapsed_s": 2.187999999994645,
+          "id": "pilot-085",
+          "kind": "transition",
+          "ok": true,
+          "target": "FAILED"
+        },
+        {
+          "attempt": 1,
+          "elapsed_s": 2.187999999994645,
+          "id": "pilot-086",
+          "kind": "claim"
+        },
+        {
+          "elapsed_s": 2.187999999994645,
+          "id": "pilot-086",
+          "kind": "transition",
+          "ok": true,
+          "target": "VERIFYING"
+        },
+        {
+          "elapsed_s": 2.202999999979511,
+          "id": "pilot-086",
+          "kind": "transition",
+          "ok": true,
+          "target": "DONE"
+        },
+        {
+          "attempt": 1,
+          "elapsed_s": 2.202999999979511,
+          "id": "pilot-087",
+          "kind": "claim"
+        },
+        {
+          "elapsed_s": 2.202999999979511,
+          "id": "pilot-087",
+          "kind": "transition",
+          "ok": true,
+          "target": "VERIFYING"
+        },
+        {
+          "elapsed_s": 2.2189999999827705,
+          "id": "pilot-087",
+          "kind": "transition",
+          "ok": true,
+          "target": "DONE"
+        },
+        {
+          "attempt": 1,
+          "elapsed_s": 2.2189999999827705,
+          "id": "pilot-088",
+          "kind": "claim"
+        },
+        {
+          "elapsed_s": 2.2189999999827705,
+          "id": "pilot-088",
+          "kind": "transition",
+          "ok": true,
+          "target": "VERIFYING"
+        },
+        {
+          "elapsed_s": 2.2189999999827705,
+          "id": "pilot-088",
+          "kind": "transition",
+          "ok": true,
+          "target": "DONE"
+        },
+        {
+          "attempt": 1,
+          "elapsed_s": 2.23499999998603,
+          "id": "pilot-089",
+          "kind": "claim"
+        },
+        {
+          "elapsed_s": 2.23499999998603,
+          "id": "pilot-089",
+          "kind": "transition",
+          "ok": true,
+          "target": "VERIFYING"
+        },
+        {
+          "elapsed_s": 2.23499999998603,
+          "id": "pilot-089",
+          "kind": "transition",
+          "ok": true,
+          "target": "DONE"
+        },
+        {
+          "attempt": 1,
+          "elapsed_s": 2.25,
+          "id": "pilot-090",
+          "kind": "claim"
+        },
+        {
+          "elapsed_s": 2.25,
+          "id": "pilot-090",
+          "kind": "transition",
+          "ok": true,
+          "target": "VERIFYING"
+        },
+        {
+          "elapsed_s": 2.25,
+          "id": "pilot-090",
+          "kind": "transition",
+          "ok": true,
+          "target": "FAILED"
+        },
+        {
+          "attempt": 1,
+          "elapsed_s": 2.265999999974156,
+          "id": "pilot-091",
+          "kind": "claim"
+        },
+        {
+          "elapsed_s": 2.265999999974156,
+          "id": "pilot-091",
+          "kind": "transition",
+          "ok": true,
+          "target": "VERIFYING"
+        },
+        {
+          "elapsed_s": 2.265999999974156,
+          "id": "pilot-091",
+          "kind": "transition",
+          "ok": true,
+          "target": "DONE"
+        },
+        {
+          "attempt": 1,
+          "elapsed_s": 2.2809999999881256,
+          "id": "pilot-092",
+          "kind": "claim"
+        },
+        {
+          "elapsed_s": 2.2809999999881256,
+          "id": "pilot-092",
+          "kind": "transition",
+          "ok": true,
+          "target": "VERIFYING"
+        },
+        {
+          "elapsed_s": 2.2809999999881256,
+          "id": "pilot-092",
+          "kind": "transition",
+          "ok": true,
+          "target": "DONE"
+        },
+        {
+          "attempt": 1,
+          "elapsed_s": 2.2969999999913853,
+          "id": "pilot-093",
+          "kind": "claim"
+        },
+        {
+          "elapsed_s": 2.2969999999913853,
+          "id": "pilot-093",
+          "kind": "transition",
+          "ok": true,
+          "target": "VERIFYING"
+        },
+        {
+          "elapsed_s": 2.2969999999913853,
+          "id": "pilot-093",
+          "kind": "transition",
+          "ok": true,
+          "target": "DONE"
+        },
+        {
+          "attempt": 1,
+          "elapsed_s": 2.2969999999913853,
+          "id": "pilot-094",
+          "kind": "claim"
+        },
+        {
+          "elapsed_s": 2.312999999994645,
+          "id": "pilot-094",
+          "kind": "transition",
+          "ok": true,
+          "target": "VERIFYING"
+        },
+        {
+          "elapsed_s": 2.312999999994645,
+          "id": "pilot-094",
+          "kind": "transition",
+          "ok": true,
+          "target": "DONE"
+        },
+        {
+          "attempt": 1,
+          "elapsed_s": 2.312999999994645,
+          "id": "pilot-095",
+          "kind": "claim"
+        },
+        {
+          "elapsed_s": 2.312999999994645,
+          "id": "pilot-095",
+          "kind": "transition",
+          "ok": true,
+          "target": "VERIFYING"
+        },
+        {
+          "elapsed_s": 2.312999999994645,
+          "id": "pilot-095",
+          "kind": "transition",
+          "ok": true,
+          "target": "FAILED"
+        },
+        {
+          "attempt": 1,
+          "elapsed_s": 2.327999999979511,
+          "id": "pilot-096",
+          "kind": "claim"
+        },
+        {
+          "elapsed_s": 2.327999999979511,
+          "id": "pilot-096",
+          "kind": "transition",
+          "ok": true,
+          "target": "VERIFYING"
+        },
+        {
+          "elapsed_s": 2.3439999999827705,
+          "id": "pilot-096",
+          "kind": "transition",
+          "ok": true,
+          "target": "DONE"
+        },
+        {
+          "attempt": 1,
+          "elapsed_s": 2.3439999999827705,
+          "id": "pilot-097",
+          "kind": "claim"
+        },
+        {
+          "elapsed_s": 2.3439999999827705,
+          "id": "pilot-097",
+          "kind": "transition",
+          "ok": true,
+          "target": "VERIFYING"
+        },
+        {
+          "elapsed_s": 2.3439999999827705,
+          "id": "pilot-097",
+          "kind": "transition",
+          "ok": true,
+          "target": "DONE"
+        },
+        {
+          "attempt": 1,
+          "elapsed_s": 2.3439999999827705,
+          "id": "pilot-098",
+          "kind": "claim"
+        },
+        {
+          "elapsed_s": 2.35999999998603,
+          "id": "pilot-098",
+          "kind": "transition",
+          "ok": true,
+          "target": "VERIFYING"
+        },
+        {
+          "elapsed_s": 2.375,
+          "id": "pilot-098",
+          "kind": "transition",
+          "ok": true,
+          "target": "DONE"
+        },
+        {
+          "attempt": 1,
+          "elapsed_s": 2.375,
+          "id": "pilot-099",
+          "kind": "claim"
+        },
+        {
+          "elapsed_s": 2.375,
+          "id": "pilot-099",
+          "kind": "transition",
+          "ok": true,
+          "target": "VERIFYING"
+        },
+        {
+          "elapsed_s": 2.375,
+          "id": "pilot-099",
+          "kind": "transition",
+          "ok": true,
+          "target": "DONE"
+        },
+        {
+          "attempt": 1,
+          "elapsed_s": 2.390999999974156,
+          "id": "pilot-100",
+          "kind": "claim"
+        },
+        {
+          "elapsed_s": 2.390999999974156,
+          "id": "pilot-100",
+          "kind": "transition",
+          "ok": true,
+          "target": "VERIFYING"
+        },
+        {
+          "elapsed_s": 2.390999999974156,
+          "id": "pilot-100",
+          "kind": "transition",
+          "ok": true,
+          "target": "FAILED"
+        }
+      ],
+      "rows": [
+        {
+          "attempts": 1,
+          "expires": null,
+          "id": "pilot-001",
+          "max_attempts": 3,
+          "payload": "mock:pass",
+          "state": "DONE",
+          "token": null
+        },
+        {
+          "attempts": 1,
+          "expires": null,
+          "id": "pilot-002",
+          "max_attempts": 3,
+          "payload": "mock:pass",
+          "state": "DONE",
+          "token": null
+        },
+        {
+          "attempts": 1,
+          "expires": null,
+          "id": "pilot-003",
+          "max_attempts": 3,
+          "payload": "mock:pass",
+          "state": "DONE",
+          "token": null
+        },
+        {
+          "attempts": 1,
+          "expires": null,
+          "id": "pilot-004",
+          "max_attempts": 3,
+          "payload": "mock:pass",
+          "state": "DONE",
+          "token": null
+        },
+        {
+          "attempts": 1,
+          "expires": null,
+          "id": "pilot-005",
+          "max_attempts": 3,
+          "payload": "mock:fail",
+          "state": "FAILED",
+          "token": null
+        },
+        {
+          "attempts": 1,
+          "expires": null,
+          "id": "pilot-006",
+          "max_attempts": 3,
+          "payload": "mock:pass",
+          "state": "DONE",
+          "token": null
+        },
+        {
+          "attempts": 1,
+          "expires": null,
+          "id": "pilot-007",
+          "max_attempts": 3,
+          "payload": "mock:pass",
+          "state": "DONE",
+          "token": null
+        },
+        {
+          "attempts": 1,
+          "expires": null,
+          "id": "pilot-008",
+          "max_attempts": 3,
+          "payload": "mock:pass",
+          "state": "DONE",
+          "token": null
+        },
+        {
+          "attempts": 1,
+          "expires": null,
+          "id": "pilot-009",
+          "max_attempts": 3,
+          "payload": "mock:pass",
+          "state": "DONE",
+          "token": null
+        },
+        {
+          "attempts": 1,
+          "expires": null,
+          "id": "pilot-010",
+          "max_attempts": 3,
+          "payload": "mock:fail",
+          "state": "FAILED",
+          "token": null
+        },
+        {
+          "attempts": 1,
+          "expires": null,
+          "id": "pilot-011",
+          "max_attempts": 3,
+          "payload": "mock:pass",
+          "state": "DONE",
+          "token": null
+        },
+        {
+          "attempts": 1,
+          "expires": null,
+          "id": "pilot-012",
+          "max_attempts": 3,
+          "payload": "mock:pass",
+          "state": "DONE",
+          "token": null
+        },
+        {
+          "attempts": 1,
+          "expires": null,
+          "id": "pilot-013",
+          "max_attempts": 3,
+          "payload": "mock:pass",
+          "state": "DONE",
+          "token": null
+        },
+        {
+          "attempts": 1,
+          "expires": null,
+          "id": "pilot-014",
+          "max_attempts": 3,
+          "payload": "mock:pass",
+          "state": "DONE",
+          "token": null
+        },
+        {
+          "attempts": 1,
+          "expires": null,
+          "id": "pilot-015",
+          "max_attempts": 3,
+          "payload": "mock:fail",
+          "state": "FAILED",
+          "token": null
+        },
+        {
+          "attempts": 1,
+          "expires": null,
+          "id": "pilot-016",
+          "max_attempts": 3,
+          "payload": "mock:pass",
+          "state": "DONE",
+          "token": null
+        },
+        {
+          "attempts": 1,
+          "expires": null,
+          "id": "pilot-017",
+          "max_attempts": 3,
+          "payload": "mock:pass",
+          "state": "DONE",
+          "token": null
+        },
+        {
+          "attempts": 1,
+          "expires": null,
+          "id": "pilot-018",
+          "max_attempts": 3,
+          "payload": "mock:pass",
+          "state": "DONE",
+          "token": null
+        },
+        {
+          "attempts": 1,
+          "expires": null,
+          "id": "pilot-019",
+          "max_attempts": 3,
+          "payload": "mock:pass",
+          "state": "DONE",
+          "token": null
+        },
+        {
+          "attempts": 1,
+          "expires": null,
+          "id": "pilot-020",
+          "max_attempts": 3,
+          "payload": "mock:fail",
+          "state": "FAILED",
+          "token": null
+        },
+        {
+          "attempts": 1,
+          "expires": null,
+          "id": "pilot-021",
+          "max_attempts": 3,
+          "payload": "mock:pass",
+          "state": "DONE",
+          "token": null
+        },
+        {
+          "attempts": 1,
+          "expires": null,
+          "id": "pilot-022",
+          "max_attempts": 3,
+          "payload": "mock:pass",
+          "state": "DONE",
+          "token": null
+        },
+        {
+          "attempts": 1,
+          "expires": null,
+          "id": "pilot-023",
+          "max_attempts": 3,
+          "payload": "mock:pass",
+          "state": "DONE",
+          "token": null
+        },
+        {
+          "attempts": 1,
+          "expires": null,
+          "id": "pilot-024",
+          "max_attempts": 3,
+          "payload": "mock:pass",
+          "state": "DONE",
+          "token": null
+        },
+        {
+          "attempts": 1,
+          "expires": null,
+          "id": "pilot-025",
+          "max_attempts": 3,
+          "payload": "mock:fail",
+          "state": "FAILED",
+          "token": null
+        },
+        {
+          "attempts": 1,
+          "expires": null,
+          "id": "pilot-026",
+          "max_attempts": 3,
+          "payload": "mock:pass",
+          "state": "DONE",
+          "token": null
+        },
+        {
+          "attempts": 1,
+          "expires": null,
+          "id": "pilot-027",
+          "max_attempts": 3,
+          "payload": "mock:pass",
+          "state": "DONE",
+          "token": null
+        },
+        {
+          "attempts": 1,
+          "expires": null,
+          "id": "pilot-028",
+          "max_attempts": 3,
+          "payload": "mock:pass",
+          "state": "DONE",
+          "token": null
+        },
+        {
+          "attempts": 1,
+          "expires": null,
+          "id": "pilot-029",
+          "max_attempts": 3,
+          "payload": "mock:pass",
+          "state": "DONE",
+          "token": null
+        },
+        {
+          "attempts": 1,
+          "expires": null,
+          "id": "pilot-030",
+          "max_attempts": 3,
+          "payload": "mock:fail",
+          "state": "FAILED",
+          "token": null
+        },
+        {
+          "attempts": 1,
+          "expires": null,
+          "id": "pilot-031",
+          "max_attempts": 3,
+          "payload": "mock:pass",
+          "state": "DONE",
+          "token": null
+        },
+        {
+          "attempts": 1,
+          "expires": null,
+          "id": "pilot-032",
+          "max_attempts": 3,
+          "payload": "mock:pass",
+          "state": "DONE",
+          "token": null
+        },
+        {
+          "attempts": 1,
+          "expires": null,
+          "id": "pilot-033",
+          "max_attempts": 3,
+          "payload": "mock:pass",
+          "state": "DONE",
+          "token": null
+        },
+        {
+          "attempts": 1,
+          "expires": null,
+          "id": "pilot-034",
+          "max_attempts": 3,
+          "payload": "mock:pass",
+          "state": "DONE",
+          "token": null
+        },
+        {
+          "attempts": 1,
+          "expires": null,
+          "id": "pilot-035",
+          "max_attempts": 3,
+          "payload": "mock:fail",
+          "state": "FAILED",
+          "token": null
+        },
+        {
+          "attempts": 1,
+          "expires": null,
+          "id": "pilot-036",
+          "max_attempts": 3,
+          "payload": "mock:pass",
+          "state": "DONE",
+          "token": null
+        },
+        {
+          "attempts": 1,
+          "expires": null,
+          "id": "pilot-037",
+          "max_attempts": 3,
+          "payload": "mock:pass",
+          "state": "DONE",
+          "token": null
+        },
+        {
+          "attempts": 1,
+          "expires": null,
+          "id": "pilot-038",
+          "max_attempts": 3,
+          "payload": "mock:pass",
+          "state": "DONE",
+          "token": null
+        },
+        {
+          "attempts": 1,
+          "expires": null,
+          "id": "pilot-039",
+          "max_attempts": 3,
+          "payload": "mock:pass",
+          "state": "DONE",
+          "token": null
+        },
+        {
+          "attempts": 1,
+          "expires": null,
+          "id": "pilot-040",
+          "max_attempts": 3,
+          "payload": "mock:fail",
+          "state": "FAILED",
+          "token": null
+        },
+        {
+          "attempts": 1,
+          "expires": null,
+          "id": "pilot-041",
+          "max_attempts": 3,
+          "payload": "mock:pass",
+          "state": "DONE",
+          "token": null
+        },
+        {
+          "attempts": 1,
+          "expires": null,
+          "id": "pilot-042",
+          "max_attempts": 3,
+          "payload": "mock:pass",
+          "state": "DONE",
+          "token": null
+        },
+        {
+          "attempts": 1,
+          "expires": null,
+          "id": "pilot-043",
+          "max_attempts": 3,
+          "payload": "mock:pass",
+          "state": "DONE",
+          "token": null
+        },
+        {
+          "attempts": 1,
+          "expires": null,
+          "id": "pilot-044",
+          "max_attempts": 3,
+          "payload": "mock:pass",
+          "state": "DONE",
+          "token": null
+        },
+        {
+          "attempts": 1,
+          "expires": null,
+          "id": "pilot-045",
+          "max_attempts": 3,
+          "payload": "mock:fail",
+          "state": "FAILED",
+          "token": null
+        },
+        {
+          "attempts": 1,
+          "expires": null,
+          "id": "pilot-046",
+          "max_attempts": 3,
+          "payload": "mock:pass",
+          "state": "DONE",
+          "token": null
+        },
+        {
+          "attempts": 1,
+          "expires": null,
+          "id": "pilot-047",
+          "max_attempts": 3,
+          "payload": "mock:pass",
+          "state": "DONE",
+          "token": null
+        },
+        {
+          "attempts": 1,
+          "expires": null,
+          "id": "pilot-048",
+          "max_attempts": 3,
+          "payload": "mock:pass",
+          "state": "DONE",
+          "token": null
+        },
+        {
+          "attempts": 1,
+          "expires": null,
+          "id": "pilot-049",
+          "max_attempts": 3,
+          "payload": "mock:pass",
+          "state": "DONE",
+          "token": null
+        },
+        {
+          "attempts": 1,
+          "expires": null,
+          "id": "pilot-050",
+          "max_attempts": 3,
+          "payload": "mock:fail",
+          "state": "FAILED",
+          "token": null
+        },
+        {
+          "attempts": 1,
+          "expires": null,
+          "id": "pilot-051",
+          "max_attempts": 3,
+          "payload": "mock:pass",
+          "state": "DONE",
+          "token": null
+        },
+        {
+          "attempts": 1,
+          "expires": null,
+          "id": "pilot-052",
+          "max_attempts": 3,
+          "payload": "mock:pass",
+          "state": "DONE",
+          "token": null
+        },
+        {
+          "attempts": 1,
+          "expires": null,
+          "id": "pilot-053",
+          "max_attempts": 3,
+          "payload": "mock:pass",
+          "state": "DONE",
+          "token": null
+        },
+        {
+          "attempts": 1,
+          "expires": null,
+          "id": "pilot-054",
+          "max_attempts": 3,
+          "payload": "mock:pass",
+          "state": "DONE",
+          "token": null
+        },
+        {
+          "attempts": 1,
+          "expires": null,
+          "id": "pilot-055",
+          "max_attempts": 3,
+          "payload": "mock:fail",
+          "state": "FAILED",
+          "token": null
+        },
+        {
+          "attempts": 1,
+          "expires": null,
+          "id": "pilot-056",
+          "max_attempts": 3,
+          "payload": "mock:pass",
+          "state": "DONE",
+          "token": null
+        },
+        {
+          "attempts": 1,
+          "expires": null,
+          "id": "pilot-057",
+          "max_attempts": 3,
+          "payload": "mock:pass",
+          "state": "DONE",
+          "token": null
+        },
+        {
+          "attempts": 1,
+          "expires": null,
+          "id": "pilot-058",
+          "max_attempts": 3,
+          "payload": "mock:pass",
+          "state": "DONE",
+          "token": null
+        },
+        {
+          "attempts": 1,
+          "expires": null,
+          "id": "pilot-059",
+          "max_attempts": 3,
+          "payload": "mock:pass",
+          "state": "DONE",
+          "token": null
+        },
+        {
+          "attempts": 1,
+          "expires": null,
+          "id": "pilot-060",
+          "max_attempts": 3,
+          "payload": "mock:fail",
+          "state": "FAILED",
+          "token": null
+        },
+        {
+          "attempts": 1,
+          "expires": null,
+          "id": "pilot-061",
+          "max_attempts": 3,
+          "payload": "mock:pass",
+          "state": "DONE",
+          "token": null
+        },
+        {
+          "attempts": 1,
+          "expires": null,
+          "id": "pilot-062",
+          "max_attempts": 3,
+          "payload": "mock:pass",
+          "state": "DONE",
+          "token": null
+        },
+        {
+          "attempts": 1,
+          "expires": null,
+          "id": "pilot-063",
+          "max_attempts": 3,
+          "payload": "mock:pass",
+          "state": "DONE",
+          "token": null
+        },
+        {
+          "attempts": 1,
+          "expires": null,
+          "id": "pilot-064",
+          "max_attempts": 3,
+          "payload": "mock:pass",
+          "state": "DONE",
+          "token": null
+        },
+        {
+          "attempts": 1,
+          "expires": null,
+          "id": "pilot-065",
+          "max_attempts": 3,
+          "payload": "mock:fail",
+          "state": "FAILED",
+          "token": null
+        },
+        {
+          "attempts": 1,
+          "expires": null,
+          "id": "pilot-066",
+          "max_attempts": 3,
+          "payload": "mock:pass",
+          "state": "DONE",
+          "token": null
+        },
+        {
+          "attempts": 1,
+          "expires": null,
+          "id": "pilot-067",
+          "max_attempts": 3,
+          "payload": "mock:pass",
+          "state": "DONE",
+          "token": null
+        },
+        {
+          "attempts": 1,
+          "expires": null,
+          "id": "pilot-068",
+          "max_attempts": 3,
+          "payload": "mock:pass",
+          "state": "DONE",
+          "token": null
+        },
+        {
+          "attempts": 1,
+          "expires": null,
+          "id": "pilot-069",
+          "max_attempts": 3,
+          "payload": "mock:pass",
+          "state": "DONE",
+          "token": null
+        },
+        {
+          "attempts": 1,
+          "expires": null,
+          "id": "pilot-070",
+          "max_attempts": 3,
+          "payload": "mock:fail",
+          "state": "FAILED",
+          "token": null
+        },
+        {
+          "attempts": 1,
+          "expires": null,
+          "id": "pilot-071",
+          "max_attempts": 3,
+          "payload": "mock:pass",
+          "state": "DONE",
+          "token": null
+        },
+        {
+          "attempts": 1,
+          "expires": null,
+          "id": "pilot-072",
+          "max_attempts": 3,
+          "payload": "mock:pass",
+          "state": "DONE",
+          "token": null
+        },
+        {
+          "attempts": 1,
+          "expires": null,
+          "id": "pilot-073",
+          "max_attempts": 3,
+          "payload": "mock:pass",
+          "state": "DONE",
+          "token": null
+        },
+        {
+          "attempts": 1,
+          "expires": null,
+          "id": "pilot-074",
+          "max_attempts": 3,
+          "payload": "mock:pass",
+          "state": "DONE",
+          "token": null
+        },
+        {
+          "attempts": 1,
+          "expires": null,
+          "id": "pilot-075",
+          "max_attempts": 3,
+          "payload": "mock:fail",
+          "state": "FAILED",
+          "token": null
+        },
+        {
+          "attempts": 1,
+          "expires": null,
+          "id": "pilot-076",
+          "max_attempts": 3,
+          "payload": "mock:pass",
+          "state": "DONE",
+          "token": null
+        },
+        {
+          "attempts": 1,
+          "expires": null,
+          "id": "pilot-077",
+          "max_attempts": 3,
+          "payload": "mock:pass",
+          "state": "DONE",
+          "token": null
+        },
+        {
+          "attempts": 1,
+          "expires": null,
+          "id": "pilot-078",
+          "max_attempts": 3,
+          "payload": "mock:pass",
+          "state": "DONE",
+          "token": null
+        },
+        {
+          "attempts": 1,
+          "expires": null,
+          "id": "pilot-079",
+          "max_attempts": 3,
+          "payload": "mock:pass",
+          "state": "DONE",
+          "token": null
+        },
+        {
+          "attempts": 1,
+          "expires": null,
+          "id": "pilot-080",
+          "max_attempts": 3,
+          "payload": "mock:fail",
+          "state": "FAILED",
+          "token": null
+        },
+        {
+          "attempts": 1,
+          "expires": null,
+          "id": "pilot-081",
+          "max_attempts": 3,
+          "payload": "mock:pass",
+          "state": "DONE",
+          "token": null
+        },
+        {
+          "attempts": 1,
+          "expires": null,
+          "id": "pilot-082",
+          "max_attempts": 3,
+          "payload": "mock:pass",
+          "state": "DONE",
+          "token": null
+        },
+        {
+          "attempts": 1,
+          "expires": null,
+          "id": "pilot-083",
+          "max_attempts": 3,
+          "payload": "mock:pass",
+          "state": "DONE",
+          "token": null
+        },
+        {
+          "attempts": 1,
+          "expires": null,
+          "id": "pilot-084",
+          "max_attempts": 3,
+          "payload": "mock:pass",
+          "state": "DONE",
+          "token": null
+        },
+        {
+          "attempts": 1,
+          "expires": null,
+          "id": "pilot-085",
+          "max_attempts": 3,
+          "payload": "mock:fail",
+          "state": "FAILED",
+          "token": null
+        },
+        {
+          "attempts": 1,
+          "expires": null,
+          "id": "pilot-086",
+          "max_attempts": 3,
+          "payload": "mock:pass",
+          "state": "DONE",
+          "token": null
+        },
+        {
+          "attempts": 1,
+          "expires": null,
+          "id": "pilot-087",
+          "max_attempts": 3,
+          "payload": "mock:pass",
+          "state": "DONE",
+          "token": null
+        },
+        {
+          "attempts": 1,
+          "expires": null,
+          "id": "pilot-088",
+          "max_attempts": 3,
+          "payload": "mock:pass",
+          "state": "DONE",
+          "token": null
+        },
+        {
+          "attempts": 1,
+          "expires": null,
+          "id": "pilot-089",
+          "max_attempts": 3,
+          "payload": "mock:pass",
+          "state": "DONE",
+          "token": null
+        },
+        {
+          "attempts": 1,
+          "expires": null,
+          "id": "pilot-090",
+          "max_attempts": 3,
+          "payload": "mock:fail",
+          "state": "FAILED",
+          "token": null
+        },
+        {
+          "attempts": 1,
+          "expires": null,
+          "id": "pilot-091",
+          "max_attempts": 3,
+          "payload": "mock:pass",
+          "state": "DONE",
+          "token": null
+        },
+        {
+          "attempts": 1,
+          "expires": null,
+          "id": "pilot-092",
+          "max_attempts": 3,
+          "payload": "mock:pass",
+          "state": "DONE",
+          "token": null
+        },
+        {
+          "attempts": 1,
+          "expires": null,
+          "id": "pilot-093",
+          "max_attempts": 3,
+          "payload": "mock:pass",
+          "state": "DONE",
+          "token": null
+        },
+        {
+          "attempts": 1,
+          "expires": null,
+          "id": "pilot-094",
+          "max_attempts": 3,
+          "payload": "mock:pass",
+          "state": "DONE",
+          "token": null
+        },
+        {
+          "attempts": 1,
+          "expires": null,
+          "id": "pilot-095",
+          "max_attempts": 3,
+          "payload": "mock:fail",
+          "state": "FAILED",
+          "token": null
+        },
+        {
+          "attempts": 1,
+          "expires": null,
+          "id": "pilot-096",
+          "max_attempts": 3,
+          "payload": "mock:pass",
+          "state": "DONE",
+          "token": null
+        },
+        {
+          "attempts": 1,
+          "expires": null,
+          "id": "pilot-097",
+          "max_attempts": 3,
+          "payload": "mock:pass",
+          "state": "DONE",
+          "token": null
+        },
+        {
+          "attempts": 1,
+          "expires": null,
+          "id": "pilot-098",
+          "max_attempts": 3,
+          "payload": "mock:pass",
+          "state": "DONE",
+          "token": null
+        },
+        {
+          "attempts": 1,
+          "expires": null,
+          "id": "pilot-099",
+          "max_attempts": 3,
+          "payload": "mock:pass",
+          "state": "DONE",
+          "token": null
+        },
+        {
+          "attempts": 1,
+          "expires": null,
+          "id": "pilot-100",
+          "max_attempts": 3,
+          "payload": "mock:fail",
+          "state": "FAILED",
+          "token": null
+        }
+      ],
+      "status": "PASS"
+    }
+  },
+  "python": "3.12.10",
+  "schema": "vek07-mock-pilot-v1",
+  "sha_verification": "operator verifies git HEAD before/after; harness does not run git",
+  "source_sha256": {
+    "adapters/codex.py": "0df05f860b8e20559ff9801ccc3a0ce9c67d1c1cee30c560aeff25ad48a9e1a4",
+    "orchestrator/scheduler.py": "275aae283c3b7603d9572d962910e2bfcdbc0ed1ab6a9d9960ca5fa0c22ff679",
+    "orchestrator/task_queue.py": "971ef82b5ba5be3b8491bd27583394f1df1de85afa1551bf0430300a814b1a09",
+    "scripts/vek07_mock_pilot.py": "8b1c2b4cb8c7d8d006b6e400e4902ed4ca6ba9d0fe94b14d4f1c45816a269c4b"
+  },
+  "status": "PASS"
+}

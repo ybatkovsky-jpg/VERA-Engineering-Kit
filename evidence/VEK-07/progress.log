@@ -1,0 +1,23 @@
+2026-12-31 10:06:56 start expected=d8da5caf28d6af2c95e3574354dc6d093685af01
+2026-12-31 10:07:04 checked out d8da5caf28d6af2c95e3574354dc6d093685af01
+verify_exit=0
+2026-12-31 10:07:05 verify_exit=0
+2026-12-31 10:07:05 baseline_exit=0
+2026-12-31 10:07:05 candidate_diff_check_exit=0
+2026-12-31 10:07:11 unittest-00 exit=0
+2026-12-31 10:07:17 unittest-01 exit=0
+2026-12-31 10:07:24 unittest-02 exit=0
+2026-12-31 10:07:29 unittest-03 exit=0
+2026-12-31 10:07:35 unittest-04 exit=0
+2026-12-31 10:07:41 unittest-05 exit=0
+2026-12-31 10:07:47 unittest-06 exit=0
+2026-12-31 10:07:52 unittest-07 exit=0
+2026-12-31 10:07:59 unittest-08 exit=0
+2026-12-31 10:08:04 unittest-09 exit=0
+2026-12-31 10:08:10 unittest-10 exit=0
+2026-12-31 10:14:16 pilot_exit=0
+2026-12-31 10:14:16 diff_exit=0
+2026-12-31 10:14:16 after=d8da5caf28d6af2c95e3574354dc6d093685af01 status_lines=0
+2026-12-31 10:14:16 pilot artifact hashes verified
+2026-12-31 10:14:16 evidence hashes written
+2026-12-31 10:14:16 RESULT=PASS
