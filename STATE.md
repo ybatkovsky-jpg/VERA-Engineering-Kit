@@ -29,3 +29,21 @@ Owner-reported runtime on exact SHA 62906ce093a915152f15610e10d2531cfd442239, Wi
 
 ## VEK-07 — DRAFT / OWNER HOLD
 Plan docs/VEK-07-MOCK-PILOT.md published in bf2b074aa2ae4fe7659710d875c022acc7c32075. Proposed synthetic workload, acceptance criteria, scope boundaries and explicit owner decisions. No pilot executed; no runtime evidence for VEK-07. No code changes, mock scope expansion, real Codex, merge or deployment. Next action: wait for explicit owner decision on mock pilot plan. Real execution separately HOLD until verified isolation and explicit approval.
+
+## VEK-07 — OWNER APPROVED / CANDIDATE PUBLISHED / RUNTIME OPEN (2026-12-31)
+Owner approved the mock pilot in docs/VEK-07-MOCK-PILOT.md and isolation design only.
+This candidate (the commit containing this entry) adds scripts/vek07_mock_pilot.py and
+docs/ISOLATION-DESIGN.md, updates the mock plan/runbook and this state. Parent
+5de71c2268ecf367333ad092f40273614d5957f9; accepted VEK-06 runtime baseline
+62906ce093a915152f15610e10d2531cfd442239. Read-only comparison before publication:
+queue, scheduler, adapter, verify script, and three existing test files match baseline.
+No product code, test suite, CI, real executor or actual isolation changes authorized.
+Expected runtime: static verify PASS, 20 tests initial + ten repeats, workload
+80 DONE / 20 FAILED with one attempt each, separate RUNNING/VERIFYING recovery and
+fencing, two real 180s watchdog intervals, clean stop and evidence hashes.
+Runtime NOT RUN by reviewer; no results, no VEK-07 acceptance. Owner will run exact
+candidate on clean disposable clone using plan runbook and return report/summary,
+regression logs, SHA256 evidence and status. Any failure or missing proof = HOLD.
+Isolation design is not implementation or security assurance; all implementation and
+real-pilot gates OPEN. Real Codex, main merge, production, secrets and other repositories
+remain HOLD and require separate explicit owner approval.
