@@ -51,3 +51,29 @@ remain HOLD and require separate explicit owner approval.
 ## VEK-07 — FUNCTIONAL PASS — OWNER-REPORTED / OFFLINE GATE — OPEN / FINAL ACCEPTANCE — HOLD (2026-12-31)
 Candidate d8da5caf28d6af2c95e3574354dc6d093685af01 (clean clone, detached HEAD; HEAD unchanged after run; working tree clean). Windows 11 Pro NT 10.0.26100.0, Python 3.12.10, PYTHONDONTWRITEBYTECODE=1. Run by owner/operator using the approved runbook: `python -B scripts/verify.py` PASS (11 locked tools, errors [], exit 0); initial + 10 repeat `python -B -m unittest discover -s tests -v` each Ran 20 tests OK exit 0; baseline diff 62906ce093a915152f15610e10d2531cfd442239..HEAD for orchestrator/adapters/tests/scripts/verify.py exit 0; candidate diff check exit 0; `python -B scripts/vek07_mock_pilot.py --candidate-sha d8da… --output pilot` exit 0, elapsed 365.593 s, errors [], phases workload/recovery/watchdog PASS, DONE 80 / FAILED 20, 100 unique claims, 200 successful transitions, attempts=1 each. Recovery recovered_count=2 (RUNNING and VERIFYING), attempts=2, stale renew/transition rejected, distinct new tokens. Watchdog configured 180 s, waits 180.016 s and 180.000 s, observed tick intervals [180.016, 180.0] s, recover counts [0,0,1], abandoned lease recovered on next tick (attempts=2), clean_stop true. `git diff --check` exit 0; git status clean; pilot SHA256SUMS verified. Evidence published at evidence/VEK-07/ (report.json, summary.json, three SQLite files, logs, SHA256SUMS).
 VEK-07 FUNCTIONAL PASS — OWNER-REPORTED. VEK-07 OFFLINE GATE — OPEN: the host network was not disconnected for this first run; the harness enforces only in-process Python socket/subprocess/os.system tripwires (guard_scope: tripwires only, not OS containment). No network calls or external effects observed, but the runbook's offline-runtime condition is not proven. VEK-07 FINAL ACCEPTANCE — HOLD pending a full runbook rerun on the same candidate d8da5caf28d6af2c95e3574354dc6d093685af01 with the network disabled, recorded in a separate evidence directory, and review of primary evidence. Initial results preserved. Isolation design docs/ISOLATION-DESIGN.md published; implementation/activation HOLD. Real Codex, main merge, production, secrets and other repositories remain HOLD and require separate explicit owner approval.
+
+## VEK-08 — DRAFT / IMPLEMENTATION CANDIDATE / ACTIVATION HOLD (2027-01-02)
+Owner authorized development of a disabled-by-default local inference adapter and
+separate Draft PR on the VEK orchestrator feature stack; main, production and
+existing mock mode are unchanged. Baseline 0e41c4f63bf61535dc95b9df632257e01e84f07a.
+Added adapters/local_model.py, orchestrator/local_pilot.py, tests/test_local_model.py
+scripts/vek08_loopback_stub.py and docs/VEK-08-LOCAL-MODEL.md; roadmap records the proposed stage. Existing
+mock queue/scheduler/Codex adapter and 20 tests are not modified. Fixed loopback
+endpoint, strict synthetic gate, independent typed verification, bounded inputs
+and responses, disposable queue; no automatic executor, server start, external
+tool use or provider fallback. This does not establish OS isolation or activate
+the adapter. Prior separate exploratory local tests: Qwen 4B 2/3, Qwen 27B 6/8 raw
+JSON, 8/8 with schema, 4 denied out-of-scope fixtures before inference; Gemma 26B
+comparison remains open. See VEK-08 specification for acceptance and explicit
+gates. Existing VEK-07 offline-runtime/final acceptance remains HOLD; arbitrary
+real execution, real Codex, production, credentials, other repositories, merge
+and deployment remain HOLD. No real client activation or target-host acceptance
+claimed. Next: independent review and exact-candidate evidence; separate owner
+approval of constrained live synthetic pilot only after required isolation checks.
+
+Implementation candidate evidence: cloud scratch Python 3.12.16; pinned source
+text subset, not a full checkout. Original modules/tests/verify/lock Git blob SHA
+match baseline. Static verifier PASS (11 tools); 46/46 unittest PASS (20 existing
++ 26 new, last run 3.580 s); explicit loopback stub HTTP PASS; no real inference
+via the adapter and no external network from tests. Full checkout, Windows and
+independent review remain OPEN.
